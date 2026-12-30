@@ -1214,6 +1214,31 @@
     #back-to-top:hover {
       transform: translateY(-3px) scale(1.05);
     }
+  /* ADATTAMENTO A TUTTI I DISPOSITIVI */
+    img, svg, video, iframe { max-width: 100%; }
+    .content-article { min-width: 0; overflow-wrap: break-word; }
+    .table-container-responsive { -webkit-overflow-scrolling: touch; }
+    @media (min-width: 601px) and (max-width: 1250px) {
+      .mouthpiece-display { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+    @media (max-width: 640px) {
+      .top-nav { position: sticky; top: 0; flex-wrap: wrap; justify-content: center; gap: 0.45rem; padding: 0.5rem 0.75rem; }
+      .nav-brand { font-size: 1rem; letter-spacing: 0.06em; }
+      .nav-actions { flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
+      .audio-btn { font-size: 0.72rem; padding: 4px 10px; }
+      .theme-btn { font-size: 0.72rem; padding: 4px 8px; }
+      .hero { padding-top: 2rem !important; }
+      .hero-title { font-size: 12.5vw; letter-spacing: 0.02em; }
+      .hero-badge { font-size: 0.62rem; letter-spacing: 0.08em; }
+      .chapter-title { font-size: 1.55rem; }
+      .comparative-table { font-size: 0.8rem; }
+      .legend-box, .method-box, .critical-box, .feature-card { padding: 1rem; }
+      .conf-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 380px) {
+      .theme-btn { padding: 3px 6px; font-size: 0.68rem; }
+      .hero-title { font-size: 11vw; }
+    }
   </style>
 </head>
 <body>
@@ -1744,6 +1769,13 @@
           <p><strong>Si racconta:</strong> Ferdinando Sebastiani (Napoli, 1855) avrebbe praticato il doppio labbro con ancia sotto.</p>
           <p><strong>Le nostre fonti dicono:</strong> Sebastiani prescrive l'ancia sopra, senza denti sul becco (<a class="inline-link" href="https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf" target="_blank">Paone 2022, p. 41</a>; <a class="inline-link" href="https://www.jstor.org/stable/25163902" target="_blank">Pearson 2007, pp. 204–206</a>) <span class="lettura lettura-i">indiretta</span>. È la configurazione 2.</p>
           <p class="legend-stato">Stato: smentita dalla letteratura specialistica</p>
+        </div>
+
+        <div class="legend-box legend-racconto">
+          <div class="legend-box-header">Si racconta anche… il clarinetto a 18 chiavi di Sebastiani</div>
+          <p><strong>Si racconta:</strong> Sebastiani suonava un clarinetto a diciotto chiavi (Meloni 2000, p. 125).</p>
+          <p><strong>Le nostre fonti dicono:</strong> il <em>Metodo</em> del 1855 documenta un clarinetto <strong>a 13 chiavi di Gennaro Bosa</strong>, suonato con l'ancia sopra (<a class="inline-link" href="https://www.jstor.org/stable/25163902" target="_blank">Pearson 2007, <em>Galpin Society Journal</em></a>; Hoeprich 2008, p. 164; illustrazione a p. 26 del <em>Metodo</em>) <span class="lettura lettura-i">indiretta</span>. Il sistema napoletano «a 18 chiavi» esiste, ma Pace lo descrive senza data e senza attribuirlo a Sebastiani, al quale riconosce solo «alcune modifiche» suggerite a Bosa (Pace 1943, pp. 41–42) <span class="lettura lettura-d">diretta</span>.</p>
+          <p class="legend-stato">Stato: 13 chiavi nel 1855; le 18 chiavi riguardano la scuola napoletana, non documentate per Sebastiani</p>
         </div>
 
         <div class="legend-box legend-racconto">
