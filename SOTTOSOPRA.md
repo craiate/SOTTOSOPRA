@@ -7,13 +7,27 @@
 
 > ### 📌 Nota metodologica ed epistemologica
 >
-> La moderna storiografia organologica impone di distinguere con chiarezza tre configurazioni fisiologiche che troppo spesso sono state confuse in una generica contrapposizione binaria:
+> La moderna storiografia organologica impone di distinguere con chiarezza quattro configurazioni fisiologiche (in origine tre: la ricerca ha aggiunto quella di Vanderhagen) che troppo spesso sono state confuse in una generica contrapposizione binaria:
 >
+> 0. **Ancia rivolta verso l'alto con denti inferiori sul becco:** l'ancia vibra contro il labbro superiore, il becco poggia sui denti inferiori («appuyé sur les dents», Vanderhagen 1785, p. 6), il labbro inferiore sigilla all'esterno;
 > 1. **Ancia rivolta verso l'alto (*Obersichblasen*) con doppio labbro storico:** entrambe le labbra ricoprono le arcate dentarie; nessun dente tocca la superficie dura del bocchino;
 > 2. **Ancia rivolta verso il basso (*Untersichblasen*) con doppio labbro:** l'ancia vibra sul labbro inferiore, ma anche il labbro superiore è ripiegato sui denti incisivi superiori senza contatto osseo diretto con il dorso del becco;
 > 3. **Ancia rivolta verso il basso (*Untersichblasen*) con presa dentale (*single-lip*):** l'ancia vibra sul labbro inferiore e i denti incisivi superiori poggiano direttamente sul dorso rigido del bocchino.
 >
 > La grande metamorfosi storica non è quindi semplicemente il passaggio da *ancia sopra* ad *ancia sotto*, ma soprattutto la transizione successiva — durata oltre un secolo e guidata da profonde ragioni ergonomiche, estetiche e meccaniche — dal **doppio labbro all'ancoraggio dentale**.
+
+---
+
+## Le quattro configurazioni a colpo d'occhio
+
+Ricostruzioni didattiche generate con l'IA a partire dalle fonti, non documenti d'epoca. Tipo di lettura: **diretta** (testo originale), **indiretta** (studi moderni), **non verificata** (citata, non controllata).
+
+| # | Configurazione | Fonti (tipo di lettura) | Immagine | Tavola |
+|---|---|---|---|---|
+| 1 | Ancia sopra, denti inferiori sul becco | Vanderhagen 1785, p. 6 (diretta) | [img](img/Configurazione_1_Vanderhagen_1785.jpeg) | [conf1](tavole/conf1.html) |
+| 2 | Ancia sopra, doppio labbro | Blasius c. 1796, pp. 47–48; Lefèvre 1802; Sebastiani 1855 (indiretta); Labanchi 1885 (diretta) | [img](img/Configurazione_2_doppio_labbro_ancia_in_alto.jpeg) | [conf2](tavole/conf2.html) |
+| 3 | Ancia sotto, doppio labbro | Berr 1836 (indiretta, [Couillez](https://www.researchcatalogue.net/view/1015375/1056291)) | [img](img/Configurazione_3_doppio_labbro_ancia_in_basso.jpeg) | [conf3](tavole/conf3.html) |
+| 4 | Ancia sotto, denti superiori sul becco | Baermann 1864, § VI *Der Ansatz* (indiretta) | [img](img/Configurazione_4_labbro_singolo_ancia_in_basso.jpeg) | [v6](tavole/v6.html) |
 
 ---
 
@@ -50,6 +64,22 @@ L'analisi comparata degli antichi metodi europei (come documentato dalle ricerch
 - **Franz Joseph Fröhlich** (1810–1811): descrive entrambe le posizioni (*«Above or below»*);
 - **Iwan Müller** (1821–1826): teorizzazione sistematica dell'ancia inferiore legata alla nuova meccanica.
 
+
+> #### Si racconta anche… Vanderhagen e il doppio labbro
+> **Si racconta:** Vanderhagen (1785) avrebbe prescritto il doppio labbro storico.
+>
+> **Le nostre fonti dicono:** il becco è «appuyé sur les dents», poggiato sui denti inferiori, con ancia in alto (p. 6, lettura diretta). È la configurazione 1.
+>
+> *Stato: smentita dalla fonte primaria*
+
+
+> #### In dubbio · Michel e l'ancia sotto
+> **Si racconta:** Joseph Michel (c. 1800) rappresenterebbe l'ancia sotto.
+>
+> **Le nostre fonti dicono:** Romero (c. 1853) attribuisce a Michel la scuola francese ad ancia sopra (citato in [Paone 2022](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf), indiretta).
+>
+> *Stato: fonti in contraddizione*
+
 Nel **1803**, Heinrich Backofen, nella prima edizione della sua *Anweisung zum Clarinettenspiel* (Lipsia, Breitkopf & Härtel), fotografa con straordinaria lucidità questo momento di equilibrio:
 
 > «Per quanto riguarda se sia meglio tenere l'ancia contro il labbro superiore o inferiore – ciò che i clarinettisti chiamano "soffiare sopra" o "sotto" – non voglio decidere. Ho già sentito persone valide con entrambi i metodi. **Qui l'abitudine fa tutto.**»
@@ -74,6 +104,14 @@ Come compensare la stabilità perduta della mano? Müller formula una soluzione 
 Nel suo trattato fondamentale (*Anweisung zu der neuen Clarinette und der Clarinette-Alto*, Op. 24, Hofmeister, Lipsia, ca. 1825–1826, pp. 23–24), Müller spiega con chiarezza geometrica le ragioni: posizionando l'ancia sotto e ancorando i denti superiori al becco, il pollice destro viene scaricato dal compito di reggere l'intero peso dello strumento, rendendo possibili legature agili, salti e combinazioni cromatiche prima impensabili.
 
 La conclusione organologica è fondamentale: **nella fonte primaria di Müller, la nuova embouchure non nasce come un capriccio timbrico astratto, ma come diretta conseguenza dell'ergonomia meccanica dello strumento.**
+
+
+> #### Da verificare · il primato di Müller
+> **Si racconta:** Müller sarebbe il primo a prescrivere i denti superiori sul becco.
+>
+> **Le nostre fonti dicono:** Müller ammette entrambe le direzioni dell'ancia, preferisce quella sotto e consiglia una carta sui denti inferiori (p. 24, diretta); la prima prescrizione esplicita dei denti superiori sul becco è di Baermann.
+>
+> *Stato: in dubbio*
 
 Questa intuizione trova conferma vent'anni dopo: nel **1824**, nella seconda edizione del suo metodo dedicata alla più complessa *Inventions-Klarinette*, anche **Backofen** modifica la propria posizione neutrale del 1803, osservando che le nuove chiavi per il pollice rendono ormai insostenibile la vecchia tecnica con ancia sopra. La meccanica stava comandando la tecnica.
 
@@ -138,6 +176,14 @@ Nel **1861**, **Carl Baermann** (1811–1885), figlio del leggendario Heinrich B
 
 Baermann spiega che questa presa garantisce una resistenza muscolare ineguagliabile e una sicurezza totale nei passaggi più impervi. A riprova della rigidità del contatto, Baermann documenta l'uso di una **placca d'argento** incastonata sul dorso dei bocchini in legno per proteggerli dall'erosione provocata dai denti superiori.
 
+
+> #### Da verificare · 1861 o 1864?
+> **Si racconta:** la prescrizione si trova nell'edizione 1861, p. 5.
+>
+> **Le nostre fonti dicono:** la nostra ricerca la colloca nell'edizione 1864, § VI *Der Ansatz* (indiretta).
+>
+> *Stato: da confrontare le due edizioni*
+
 La contrapposizione tra le due scuole a metà Ottocento può essere riassunta così:
 
 | Parametro | Tradizione Francese (Berr / Klosé / Mimart) | Tradizione Germanica (Müller / Baermann) |
@@ -154,6 +200,22 @@ La contrapposizione tra le due scuole a metà Ottocento può essere riassunta co
 La storiografia musicale del passato ha talvolta descritto l'Italia come un paese rimasto ciecamente ancorato all'antica *ancia sopra*. Gli studi moderni (tra cui le ricerche di Gianluca Campagnolo recepite dalla HSLU) hanno fatto piena luce:
 
 I capiscuola italiani dell'Ottocento — da **Ferdinando Sebastiani** a Napoli fino a **Ernesto Labanchi** e al celebre virtuoso **Gino Cioffi** (storica prima parte della Boston Symphony Orchestra) — non difendevano l'ancia sopra, ma praticavano con fierezza l'imboccatura a **DOPPIO LABBRO CON ANCIA SOTTO**.
+
+
+> #### Si racconta anche… Sebastiani con l'ancia sotto
+> **Si racconta:** Ferdinando Sebastiani (Napoli, 1855) avrebbe praticato il doppio labbro con ancia sotto.
+>
+> **Le nostre fonti dicono:** Sebastiani prescrive l'ancia sopra, senza denti sul becco ([Paone 2022, p. 41](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf); [Pearson 2007, pp. 204–206](https://www.jstor.org/stable/25163902); indiretta). È la configurazione 2.
+>
+> *Stato: smentita dalla letteratura specialistica*
+
+
+> #### Si racconta anche… «Ernesto» Labanchi, Ricordi
+> **Si racconta:** il metodo sarebbe di Ernesto Labanchi, Ricordi, con ancia sotto.
+>
+> **Le nostre fonti dicono:** l'autore è **Gaetano** Labanchi, primo clarinetto del San Carlo, editore Calì di Napoli (ritratto datato 1885): doppio labbro con preferenza per l'ancia sopra (pp. 2–3, diretta).
+>
+> *Stato: smentita dalla fonte primaria*
 
 ### Le ragioni dell'estetica italiana
 1. **L'ideale vocale-belcantistico:** il clarinetto in Italia è lo strumento del melodramma. Il doppio labbro ad ancia sotto garantiva un suono rotondo, vellutato, privo di qualsiasi asprezza percussiva, capace di gareggiare con i soprani e i tenori di Donizetti, Bellini e Verdi;
@@ -201,6 +263,21 @@ Negli Stati Uniti, leggende del clarinetto come **Ralph McLane** (Philadelphia O
 - **Meccanismo naturale anti-morso (*anti-biting*):** impossibilità fisica di stringere eccessivamente l'ancia senza avvertire dolore al labbro superiore, garantendo la massima vibrazione libera della canna;
 - **Apertura totale della cavità faringea e laringea;**
 - **Omogeneità assoluta di timbro e controllo dinamico dal *pianissimo* impercettibile al *fortissimo*.
+
+---
+
+## Approfondimento – Anatomia del gesto: cosa succede dentro la bocca
+
+La storia dice *dove* stanno ancia e denti; l'imaging moderno mostra *come* lavorano lingua, mandibola e cavità orale. Le osservazioni riguardano l'imboccatura moderna (configurazione 4).
+
+| Punto di controllo | Cosa si osserva | Fonte |
+|---|---|---|
+| Lingua e vocali | Posture vocaliche diverse per registro | [video EMA](https://www.youtube.com/watch?v=m3htcLHzjpc) |
+| Profilo sagittale | Fluoroscopia di lingua, mandibola e becco | [Watkins](https://www.youtube.com/watch?v=q0mti63FWQ4) |
+| Posizione dei denti | Radiografie del morso | [Pirc](https://www.youtube.com/watch?v=EGF4WOlhBBE) |
+| Movimento della lingua | Ecografia in tempo reale | [Spring](https://www.youtube.com/watch?v=nRG4rx6mWwE) |
+
+Staccato di punta ([tavola v5](tavole/v5.html)) e staccato ancorato, con la punta dietro gli incisivi inferiori e il dorso a gobba contro l'ancia ([tavola v6](tavole/v6.html)). Nelle tavole storiche la lingua è una **ricostruzione**.
 
 ---
 
@@ -306,6 +383,8 @@ Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di
 - **Roeser, Valentin** (1764). *Essai d'instruction à l'usage de ceux qui composent pour la clarinette et le cor*. Paris: Le Menu.
 - **Van der Hagen, Amand** (1785; c. 1798). *Méthode nouvelle et raisonnée pour la clarinette*. Paris: Boyer.
 
+- **Labanchi, Gaetano** (c. 1885–1886). *Metodo progressivo per clarinetto*. Napoli: Calì. (lettura diretta, pp. 2–3)
+
 ### Fonti Secondarie, Archivi e Ricerche Accademico-Organologiche
 - **HSLU (Hochschule Luzern) – Cladid-Wiki**: *Embouchure* / *Ansatz, Ansatzformung, Embouchure*. [wiki.hslu.ch/cladid](https://wiki.hslu.ch/cladid/index.php?title=Embouchure).
 - **IRHiS (Institut de recherches historiques du Septentrion)**: *Transmission de savoir-faire musicaux à l'époque moderne*. [books.openedition.org/irhis/4432](https://books.openedition.org/irhis/4432).
@@ -320,3 +399,10 @@ Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di
 - **Rendall, F. Geoffrey** (1954 / 1971). *The Clarinet: Some Notes upon Its History and Construction*. London: Ernest Benn.
 - **Rice, Albert R.** (2003 / 2012). "The Development of the Clarinet as depicted in Austro-German Instruction Sources, 1732-1892", in *The Clarinet in the Classical Period*, Oxford University Press.
 - **Rice, Albert R.** (2017). *Notes for Clarinetists: A Guide to the Repertoire*. Oxford University Press.
+- **Paone, Luigi** (2022). *Reed above*. [PDF](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf).
+- **Pearson, Ingrid E.** (2007). [JSTOR](https://www.jstor.org/stable/25163902), pp. 204–206.
+- **Hoeprich, T. Eric** (1984). [DOI](https://doi.org/10.1093/earlyj/12.1.49).
+- **Charlton, David** (1988). *Early Music* XVI/3. [DOI](https://doi.org/10.1093/earlyj/xvi.3.396).
+- **Couillez**: ricerca su Berr. [Research Catalogue](https://www.researchcatalogue.net/view/1015375/1056291).
+
+> **Nota sulle fonti non verificate:** Diderot 1768, Carnaud 1829, Fröhlich, Mimart 1911, Gay 1932, Kastner 1848, Backofen 1824, Cioffi, Kell, McLane, Wright e Morales sono mantenuti come nel testo originale, ma non sono ancora stati controllati da noi sulle fonti.

@@ -793,6 +793,20 @@
       margin-bottom: 0;
     }
 
+    /* RIQUADRI "SI RACCONTA ANCHE" */
+    .legend-box{border-left:4px solid #b45309;background:rgba(180,83,9,.08);border-radius:var(--border-radius-md);padding:1.1rem 1.3rem;margin:1.8rem 0;}
+    .legend-box.legend-dubbio{border-left-color:#7c3aed;background:rgba(124,58,237,.08);}
+    .legend-box.legend-verifica{border-left-color:#64748b;background:rgba(100,116,139,.10);}
+    .legend-box-header{font-family:var(--font-display);font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.6rem;}
+    .legend-box p{font-size:.93rem;margin-bottom:.45rem;}
+    .legend-stato{font-size:.8rem!important;font-weight:700;opacity:.8;margin-bottom:0!important;}
+    .conf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin:1.5rem 0;}
+    .conf-card{border:1px solid var(--badge-critical-border,rgba(128,128,128,.3));border-radius:var(--border-radius-md);overflow:hidden;}
+    .conf-card img{width:100%;display:block;background:#fff;}
+    .conf-card div{padding:.8rem 1rem;font-size:.9rem;}
+    .lettura{display:inline-block;font-size:.72rem;font-weight:700;padding:.1rem .45rem;border-radius:4px;margin-left:.3rem;vertical-align:middle;}
+    .lettura-d{background:rgba(16,185,129,.18);} .lettura-i{background:rgba(59,130,246,.18);} .lettura-n{background:rgba(100,116,139,.2);}
+
     /* LIST CARDS & FEATURE BOXES */
     .feature-grid {
       display: grid;
@@ -1356,6 +1370,7 @@
       <nav>
         <ul class="toc-list">
           <li><a href="#metodologia" class="toc-link">📌 Nota Metodologica</a></li>
+          <li><a href="#quattro-configurazioni" class="toc-link">Le 4 configurazioni</a></li>
           <li><a href="#prologo" class="toc-link">Prologo: Nato al contrario</a></li>
           <li><a href="#capitolo-1" class="toc-link">Cap. 1: Prima della rivoluzione</a></li>
           <li><a href="#capitolo-2" class="toc-link">Cap. 2: La svolta di Iwan Müller</a></li>
@@ -1366,6 +1381,7 @@
           <li><a href="#capitolo-7" class="toc-link">Cap. 7: La Scuola Italiana</a></li>
           <li><a href="#capitolo-8" class="toc-link">Cap. 8: La Banda Militare</a></li>
           <li><a href="#capitolo-9" class="toc-link">Cap. 9: Il Novecento & l'élite</a></li>
+          <li><a href="#anatomia-gesto" class="toc-link">Anatomia del gesto</a></li>
           <li><a href="#capitolo-10" class="toc-link">Cap. 10: Quadro Critico</a></li>
           <li><a href="#tabella-comparativa" class="toc-link">Tabella Comparativa</a></li>
           <li><a href="#cronologia" class="toc-link">Grande Cronologia</a></li>
@@ -1385,9 +1401,10 @@
             <span>📌</span> Nota metodologica ed epistemologica
           </div>
           <p>
-            La moderna storiografia organologica impone di distinguere con rigore scientifico <strong>tre fenomeni fisiologici</strong> che troppo spesso sono stati fusi in una generica contrapposizione binaria:
+            La moderna storiografia organologica impone di distinguere con rigore scientifico <strong>quattro configurazioni</strong> (in origine se ne contavano tre: la ricerca ne ha aggiunta una, quella di Vanderhagen) che troppo spesso sono stati fusi in una generica contrapposizione binaria:
           </p>
           <ol>
+            <li><strong>Ancia rivolta verso l'alto con denti inferiori sul becco:</strong> l'ancia vibra contro il labbro superiore, il becco poggia sui denti inferiori («appuyé sur les dents», Vanderhagen 1785, p. 6) e il labbro inferiore sigilla all'esterno;</li>
             <li><strong>Ancia rivolta verso l'alto (<em>Obersichblasen</em>) con doppio labbro storico:</strong> entrambe le labbra ricoprono le arcate dentarie; nessun dente tocca il bocchino;</li>
             <li><strong>Ancia rivolta verso il basso (<em>Untersichblasen</em>) con doppio labbro:</strong> l'ancia vibra sul labbro inferiore, ma anche il labbro superiore ripiegato protegge i denti incisivi senza contatto osseo diretto col dorso del becco;</li>
             <li><strong>Ancia rivolta verso il basso (<em>Untersichblasen</em>) con presa dentale (<em>single-lip</em>):</strong> l'ancia vibra sul labbro inferiore e i denti incisivi superiori poggiano direttamente sul dorso rigido del bocchino.</li>
@@ -1395,6 +1412,23 @@
           <p style="margin-bottom: 0; font-size: 0.95rem; color: var(--accent-gold); font-weight: 600;">
             La trasformazione storica non è quindi un banale salto binario "ancia sopra ➔ ancia sotto", ma soprattutto il passaggio successivo — durato oltre un secolo — dal doppio labbro all'ancoraggio dentale.
           </p>
+        </div>
+      </section>
+
+
+      <!-- LE QUATTRO CONFIGURAZIONI (integrazione) -->
+      <section class="chapter-section" id="quattro-configurazioni">
+        <div class="chapter-header">
+          <span class="chapter-num">Tavole</span>
+          <h2 class="chapter-title">Le quattro configurazioni a colpo d'occhio</h2>
+          <div class="chapter-divider"></div>
+        </div>
+        <p>Le immagini sono <strong>ricostruzioni didattiche</strong> generate con l'IA a partire dalle fonti, non documenti d'epoca. Ogni fonte è marcata col tipo di lettura: <span class="lettura lettura-d">diretta</span> letta sul testo originale, <span class="lettura lettura-i">indiretta</span> tramite studi moderni, <span class="lettura lettura-n">non verificata</span> citata ma non ancora controllata.</p>
+        <div class="conf-grid">
+          <div class="conf-card"><img src="img/Configurazione_1_Vanderhagen_1785.jpeg" alt="Configurazione 1" loading="lazy"><div><strong>1 · Ancia sopra, denti inferiori sul becco</strong><br>Vanderhagen 1785, p. 6 <span class="lettura lettura-d">diretta</span><br><a class="inline-link" href="tavole/conf1.html" target="_blank">Tavola interattiva</a></div></div>
+          <div class="conf-card"><img src="img/Configurazione_2_doppio_labbro_ancia_in_alto.jpeg" alt="Configurazione 2" loading="lazy"><div><strong>2 · Ancia sopra, doppio labbro</strong><br>Blasius c. 1796, pp. 47–48; Lefèvre 1802; Sebastiani 1855 <span class="lettura lettura-i">indiretta</span>; Labanchi 1885 <span class="lettura lettura-d">diretta</span><br><a class="inline-link" href="tavole/conf2.html" target="_blank">Tavola interattiva</a></div></div>
+          <div class="conf-card"><img src="img/Configurazione_3_doppio_labbro_ancia_in_basso.jpeg" alt="Configurazione 3" loading="lazy"><div><strong>3 · Ancia sotto, doppio labbro</strong><br>Berr 1836 <span class="lettura lettura-i">indiretta</span> (<a class="inline-link" href="https://www.researchcatalogue.net/view/1015375/1056291" target="_blank">Couillez</a>)<br><a class="inline-link" href="tavole/conf3.html" target="_blank">Tavola interattiva</a></div></div>
+          <div class="conf-card"><img src="img/Configurazione_4_labbro_singolo_ancia_in_basso.jpeg" alt="Configurazione 4" loading="lazy"><div><strong>4 · Ancia sotto, denti superiori sul becco</strong><br>Baermann 1864, § VI <em>Der Ansatz</em> <span class="lettura lettura-i">indiretta</span><br><a class="inline-link" href="tavole/v6.html" target="_blank">Tavola interattiva (moderna)</a></div></div>
         </div>
       </section>
 
@@ -1463,6 +1497,21 @@
           </div>
         </div>
 
+
+        <div class="legend-box legend-racconto">
+          <div class="legend-box-header">Si racconta anche… Vanderhagen e il doppio labbro</div>
+          <p><strong>Si racconta:</strong> Vanderhagen (1785) avrebbe prescritto il doppio labbro storico, con nessun dente a contatto del becco.</p>
+          <p><strong>Le nostre fonti dicono:</strong> il becco è «appuyé sur les dents», cioè poggiato sui denti inferiori, con l'ancia in alto (p. 6) <span class="lettura lettura-d">diretta</span>. È la configurazione 1, distinta dal doppio labbro.</p>
+          <p class="legend-stato">Stato: smentita dalla fonte primaria</p>
+        </div>
+
+        <div class="legend-box legend-dubbio">
+          <div class="legend-box-header">In dubbio · Michel e l'ancia sotto</div>
+          <p><strong>Si racconta:</strong> Joseph Michel (c. 1800) rappresenterebbe l'ancia sotto.</p>
+          <p><strong>Le nostre fonti dicono:</strong> Romero (c. 1853) attribuisce a Michel proprio la scuola francese ad ancia sopra (citato in <a class="inline-link" href="https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf" target="_blank">Paone 2022</a>) <span class="lettura lettura-i">indiretta</span>.</p>
+          <p class="legend-stato">Stato: fonti in contraddizione, da leggere il metodo di Michel</p>
+        </div>
+
         <p>
           Nel <strong>1803</strong>, il celebre didatta e virtuoso tedesco <strong>Johann Georg Heinrich Backofen</strong> annota nella prima edizione del suo trattato (<em>Anweisung zum Clarinettenspiel</em>, Lipsia, Breitkopf & Härtel):
         </p>
@@ -1519,6 +1568,14 @@
             — HSLU Cladid-Wiki, Studio sull'Embouchure Storica (2024)
           </div>
         </blockquote>
+
+
+        <div class="legend-box legend-verifica">
+          <div class="legend-box-header">Da verificare · la «citazione» HSLU e il primato di Müller</div>
+          <p><strong>Si racconta:</strong> la frase tra virgolette qui sopra sarebbe una citazione del Cladid-Wiki HSLU; Müller sarebbe il primo a prescrivere i denti superiori sul becco.</p>
+          <p><strong>Le nostre fonti dicono:</strong> la frase sembra una parafrasi, non una citazione testuale. Müller ammette entrambe le direzioni dell'ancia, preferisce quella sotto e consiglia una carta sui denti inferiori (p. 24) <span class="lettura lettura-d">diretta</span>; la prima prescrizione esplicita dei denti superiori sul becco è di Baermann.</p>
+          <p class="legend-stato">Stato: da verificare sul testo HSLU; il primato di Müller è in dubbio</p>
+        </div>
 
         <p>
           La conferma arriva nel <strong>1824</strong>: nella seconda edizione del suo metodo per la <em>Inventions-Klarinette</em>, anche <strong>Backofen</strong> abbandona la neutralità del 1803 e collega esplicitamente le nuove chiavi per il pollice alla necessità di abbandonare l'ancia sopra.
@@ -1635,6 +1692,13 @@
         <p>
           Baermann sostiene che questa tecnica offre una resistenza fisica ineguagliabile e una sicurezza totale. A riprova della pressione dentale, Baermann documenta l'uso di una <strong>placca d'argento</strong> incastonata sul dorso dei bocchini in legno per proteggerli dall'erosione dei denti.
         </p>
+
+        <div class="legend-box legend-verifica">
+          <div class="legend-box-header">Da verificare · 1861 o 1864?</div>
+          <p><strong>Si racconta:</strong> la prescrizione si trova nell'edizione 1861, p. 5.</p>
+          <p><strong>Le nostre fonti dicono:</strong> la nostra ricerca la colloca nell'edizione 1864, § VI <em>Der Ansatz</em> <span class="lettura lettura-i">indiretta</span>.</p>
+          <p class="legend-stato">Stato: da confrontare le due edizioni</p>
+        </div>
       </section>
 
       <!-- CAPITOLO 7 -->
@@ -1649,6 +1713,20 @@
           Una correzione storiografica fondamentale riguarda l'Italia. A lungo descritta come custode dell'ancia sopra, i grandi capiscuola italiani — da <strong>Ferdinando Sebastiani</strong> a Napoli fino a <strong>Ernesto Labanchi</strong> e al celebre virtuoso <strong>Gino Cioffi</strong> (storica prima parte della Boston Symphony) — praticavano con fierezza il <strong>DOPPIO LABBRO CON ANCIA SOTTO</strong>.
         </p>
 
+
+        <div class="legend-box legend-racconto">
+          <div class="legend-box-header">Si racconta anche… Sebastiani con l'ancia sotto</div>
+          <p><strong>Si racconta:</strong> Ferdinando Sebastiani (Napoli, 1855) avrebbe praticato il doppio labbro con ancia sotto.</p>
+          <p><strong>Le nostre fonti dicono:</strong> Sebastiani prescrive l'ancia sopra, senza denti sul becco (<a class="inline-link" href="https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf" target="_blank">Paone 2022, p. 41</a>; <a class="inline-link" href="https://www.jstor.org/stable/25163902" target="_blank">Pearson 2007, pp. 204–206</a>) <span class="lettura lettura-i">indiretta</span>. È la configurazione 2.</p>
+          <p class="legend-stato">Stato: smentita dalla letteratura specialistica</p>
+        </div>
+
+        <div class="legend-box legend-racconto">
+          <div class="legend-box-header">Si racconta anche… «Ernesto» Labanchi, Ricordi</div>
+          <p><strong>Si racconta:</strong> il metodo sarebbe di Ernesto Labanchi, edito da Ricordi, con ancia sotto.</p>
+          <p><strong>Le nostre fonti dicono:</strong> l'autore è <strong>Gaetano</strong> Labanchi, primo clarinetto del San Carlo, editore Calì di Napoli (ritratto datato 1885). Descrive il doppio labbro e dichiara la preferenza per l'ancia sopra (pp. 2–3) <span class="lettura lettura-d">diretta</span>.</p>
+          <p class="legend-stato">Stato: smentita dalla fonte primaria</p>
+        </div>
         <div class="feature-card" style="margin: 1.5rem 0;">
           <div class="feature-card-title">
             <span class="badge-icon">🎭</span> L'Ideale Estetico Italiano
@@ -1721,6 +1799,26 @@
             L'analisi archeologica sugli strumenti del virtuoso britannico <strong>Reginald Kell</strong> mostra bocchini privi di qualsiasi incisione dentale. Negli Stati Uniti, leggende come <strong>Ralph McLane</strong> (Philadelphia Orchestra), <strong>Harold Wright</strong> (Boston Symphony Orchestra) e oggi <strong>Ricardo Morales</strong> lo hanno adottato per il suo meccanismo naturale <em>"anti-morso"</em> e per la massima apertura della cavità faringea.
           </p>
         </div>
+      </section>
+
+
+      <!-- ANATOMIA DEL GESTO (integrazione) -->
+      <section class="chapter-section" id="anatomia-gesto">
+        <div class="chapter-header">
+          <span class="chapter-num">Approfondimento</span>
+          <h2 class="chapter-title">Anatomia del gesto: cosa succede dentro la bocca</h2>
+          <div class="chapter-divider"></div>
+        </div>
+        <p>La storia dice <em>dove</em> stanno ancia e denti; l'imaging moderno mostra <em>come</em> lavorano lingua, mandibola e cavità orale. Queste osservazioni riguardano l'imboccatura moderna (configurazione 4) e non vanno proiettate automaticamente sulle prassi storiche.</p>
+        <div class="table-container-responsive"><table class="comparative-table">
+          <thead><tr><th>Punto di controllo</th><th>Cosa si osserva</th><th>Fonte</th></tr></thead>
+          <tbody>
+            <tr><td>Lingua e vocali</td><td>La lingua assume posture vocaliche diverse per registro; l'articolografia mostra posizioni stabili e ripetibili</td><td><a class="inline-link" href="https://www.youtube.com/watch?v=m3htcLHzjpc" target="_blank">video EMA</a></td></tr>
+            <tr><td>Profilo sagittale</td><td>Fluoroscopia di lingua, mandibola e becco durante l'esecuzione</td><td><a class="inline-link" href="https://www.youtube.com/watch?v=q0mti63FWQ4" target="_blank">Watkins, fluoroscopia</a></td></tr>
+            <tr><td>Posizione dei denti</td><td>Radiografie del morso e dell'appoggio del becco</td><td><a class="inline-link" href="https://www.youtube.com/watch?v=EGF4WOlhBBE" target="_blank">Pirc, radiografie</a></td></tr>
+            <tr><td>Movimento della lingua</td><td>Ecografia della lingua in tempo reale</td><td><a class="inline-link" href="https://www.youtube.com/watch?v=nRG4rx6mWwE" target="_blank">Spring, ecografia</a></td></tr>
+          </tbody></table></div>
+        <p>Due modi di staccare, mostrati nelle tavole interattive: lo <strong>staccato di punta</strong>, con la punta della lingua che tocca l'ancia (<a class="inline-link" href="tavole/v5.html" target="_blank">tavola v5</a>), e lo <strong>staccato ancorato</strong>, con la punta dietro gli incisivi inferiori e il dorso che si solleva a gobba contro l'ancia (<a class="inline-link" href="tavole/v6.html" target="_blank">tavola v6</a>). Nelle tavole delle configurazioni storiche la posizione della lingua è una <strong>ricostruzione</strong>, perché nessuna fonte d'epoca la descrive con questa precisione.</p>
       </section>
 
       <!-- CAPITOLO 10 -->
@@ -2010,6 +2108,36 @@
         </div>
 
         <ul class="sources-list" id="sourcesContainer">
+          <li class="source-card" data-search="paone 2022 reed above ancia sopra sebastiani romero">
+            <span class="source-author">Paone, Luigi</span> (2022). <span class="source-work">Reed above</span>. Scuola di Clarinetto.
+            <br><a href="https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf" target="_blank" rel="noopener" class="source-link">PDF</a>
+          </li>
+
+          <li class="source-card" data-search="pearson 2007 jstor reed above sebastiani">
+            <span class="source-author">Pearson, Ingrid E.</span> (2007). Articolo su JSTOR, pp. 204–206.
+            <br><a href="https://www.jstor.org/stable/25163902" target="_blank" rel="noopener" class="source-link">JSTOR</a>
+          </li>
+
+          <li class="source-card" data-search="hoeprich 1984 early music reed position">
+            <span class="source-author">Hoeprich, T. Eric</span> (1984). "Clarinet Reed Position in the 18th Century", <span class="source-work">Early Music</span> 12/1.
+            <br><a href="https://doi.org/10.1093/earlyj/12.1.49" target="_blank" rel="noopener" class="source-link">DOI</a>
+          </li>
+
+          <li class="source-card" data-search="charlton 1988 early music">
+            <span class="source-author">Charlton, David</span> (1988). <span class="source-work">Early Music</span> XVI/3.
+            <br><a href="https://doi.org/10.1093/earlyj/xvi.3.396" target="_blank" rel="noopener" class="source-link">DOI</a>
+          </li>
+
+          <li class="source-card" data-search="couillez berr research catalogue doppio labbro">
+            <span class="source-author">Couillez</span> Ricerca su Berr e il doppio labbro, Research Catalogue.
+            <br><a href="https://www.researchcatalogue.net/view/1015375/1056291" target="_blank" rel="noopener" class="source-link">Research Catalogue</a>
+          </li>
+
+          <li class="source-card" data-search="labanchi gaetano metodo progressivo napoli cali 1885">
+            <span class="source-author">Labanchi, Gaetano</span> (c. 1885–1886). <span class="source-work">Metodo progressivo per clarinetto</span>. Napoli: Calì. Lettura diretta, pp. 2–3.
+            
+          </li>
+
           
           <li class="source-card" data-search="backofen anweisung clarinettenspiel lipsia 1803 1824 inventions-klarinette">
             <span class="source-author">Backofen, Johann Georg Heinrich</span> (1803; 2ª ed. 1824). 
