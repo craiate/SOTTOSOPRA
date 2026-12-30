@@ -5,7 +5,7 @@
 
 ---
 
-> ### 📌 Nota metodologica ed epistemologica
+> ### Nota metodologica ed epistemologica
 >
 > La moderna storiografia organologica impone di distinguere con chiarezza quattro configurazioni fisiologiche (in origine tre: la ricerca ha aggiunto quella di Vanderhagen) che troppo spesso sono state confuse in una generica contrapposizione binaria:
 >
@@ -37,7 +37,7 @@ Il clarinetto nasce sul finire del XVII secolo a Norimberga dall'opera di Johann
 
 Per tutto il Settecento e fino ai primi dell'Ottocento, la stragrande maggioranza dei clarinettisti in Europa suona con l'**ancia rivolta verso l'alto (*Obersichblasen*)**, a diretto contatto con il labbro superiore. Sia l'ancia che il bocchino erano avvolti e sigillati dalle due labbra morbide, secondo la logica del **doppio labbro storico**.
 
-I trattati fondamentali dell'epoca lo documentano in modo inequivocabile:
+I trattati fondamentali dell'epoca lo documentano:
 - **Valentin Roeser** (1764, *Essai d'instruction à l'usage de ceux qui composent pour la clarinette*);
 - **Amand van der Hagen** (1785 e c. 1798, *Méthode nouvelle et raisonnée pour la clarinette*);
 - **Matthieu-Frédéric Blasius** (c. 1796, *Nouvelle méthode de clarinette*);
@@ -80,7 +80,7 @@ L'analisi comparata degli antichi metodi europei (come documentato dalle ricerch
 >
 > *Stato: fonti in contraddizione*
 
-Nel **1803**, Heinrich Backofen, nella prima edizione della sua *Anweisung zum Clarinettenspiel* (Lipsia, Breitkopf & Härtel), fotografa con straordinaria lucidità questo momento di equilibrio:
+Nel **1803**, Heinrich Backofen, nella prima edizione della sua *Anweisung zum Clarinettenspiel* (Lipsia, Breitkopf & Härtel), fotografa con lucidità questo momento di equilibrio:
 
 > «Per quanto riguarda se sia meglio tenere l'ancia contro il labbro superiore o inferiore – ciò che i clarinettisti chiamano "soffiare sopra" o "sotto" – non voglio decidere. Ho già sentito persone valide con entrambi i metodi. **Qui l'abitudine fa tutto.**»
 
@@ -170,7 +170,7 @@ Solo nel **1932**, con il metodo di **Eugène Gay**, la possibilità di appoggia
 
 Mentre la Francia difende il doppio labbro come presidio di purezza timbrica vocale, la scuola germanica trasforma l'impostazione a presa dentale in un canone programmatico.
 
-Nel **1861**, **Carl Baermann** (1811–1885), figlio del leggendario Heinrich Baermann per cui Weber scrisse i suoi capolavori, pubblica la monumentale *Vollständige Clarinett-Schule*, Op. 63 (Johann André, Offenbach/Main). A pagina 5, Baermann stabilisce:
+Nel **1861**, **Carl Baermann** (1811–1885), figlio di Heinrich Baermann per cui Weber scrisse i suoi capolavori, pubblica la *Vollständige Clarinett-Schule*, Op. 63 (Johann André, Offenbach/Main). A pagina 5, Baermann stabilisce:
 - L'ancia deve stare sotto;
 - **I denti incisivi superiori devono toccare e far presa direttamente sul becco.**
 
@@ -197,9 +197,9 @@ La contrapposizione tra le due scuole a metà Ottocento può essere riassunta co
 
 ## Capitolo 7 – La Scuola Italiana: il Belcanto ad ancia sotto e la lunga transizione
 
-La storiografia musicale del passato ha talvolta descritto l'Italia come un paese rimasto ciecamente ancorato all'antica *ancia sopra*. Gli studi moderni (tra cui le ricerche di Gianluca Campagnolo recepite dalla HSLU) hanno fatto piena luce:
+La storiografia musicale del passato ha talvolta descritto l'Italia come un paese rimasto ancorato all'antica *ancia sopra*. Gli studi moderni (tra cui le ricerche di Gianluca Campagnolo recepite dalla HSLU) hanno rivisto questo quadro:
 
-I capiscuola italiani dell'Ottocento — da **Ferdinando Sebastiani** a Napoli fino a **Ernesto Labanchi** e al celebre virtuoso **Gino Cioffi** (storica prima parte della Boston Symphony Orchestra) — non difendevano l'ancia sopra, ma praticavano con fierezza l'imboccatura a **DOPPIO LABBRO CON ANCIA SOTTO**.
+I capiscuola italiani dell'Ottocento — da **Ferdinando Sebastiani** a Napoli fino a **Ernesto Labanchi** e al celebre virtuoso **Gino Cioffi** (storica prima parte della Boston Symphony Orchestra) — non difendevano l'ancia sopra, ma praticavano l'imboccatura a **doppio labbro con ancia sotto**.
 
 
 > #### Si racconta anche… Sebastiani con l'ancia sotto
@@ -230,7 +230,7 @@ La transizione italiana verso la presa a labbro singolo fu una delle più lunghe
 
 Una tesi assai diffusa afferma che l'imboccatura a labbro singolo con i denti sul becco sia stata "inventata" dalle bande militari. La documentazione storica impone di precisare: Müller descrive e prescrive la presa dentale già nel 1825 per esigenze organologico-meccaniche, prima dell'esplosione delle grandi riforme bandistiche.
 
-Tuttavia, la banda militare dell'Ottocento ha agito come il più potente **selezionatore e acceleratore pratico** della storia della musica.
+Tuttavia, la banda militare dell'Ottocento ha agito come un potente **selezionatore e acceleratore pratico** della storia della musica.
 
 ### Le condizioni operative del clarinettista militare:
 - Suonare in piedi e in marcia su terreni sconnessi;
@@ -238,10 +238,10 @@ Tuttavia, la banda militare dell'Ottocento ha agito come il più potente **selez
 - Proiettare il suono all'aperto per emergere sopra potenti masse di ottoni e percussioni;
 - Suonare per ore in condizioni climatiche estreme.
 
-In questo contesto, l'antica imboccatura (*ancia sopra e doppio labbro*) mostrava limiti insormontabili: ogni sobbalzo si scaricava direttamente sull'ancia, causando stecche e perdita di tenuta d'aria. L'**ancia sotto con i denti superiori ancorati al becco** forniva invece un perno osseo indeformabile collegato al cranio.
+In questo contesto, l'antica imboccatura (*ancia sopra e doppio labbro*) mostrava limiti evidenti: ogni sobbalzo si scaricava direttamente sull'ancia, causando stecche e perdita di tenuta d'aria. L'**ancia sotto con i denti superiori ancorati al becco** forniva invece un perno osseo indeformabile collegato al cranio.
 
 ### Le fonti della musica militare europea:
-- **Francia:** Georges Kastner pubblica nel 1848 il monumentale *Manuel général de musique militaire à l'usage des armées françaises*, che testimonia la riorganizzazione delle fanfare reggimentali; l'iconografia e le fotografie della *Musique de la Garde de Paris* del 1859 mostrano imponenti sezioni di clarinetti;
+- **Francia:** Georges Kastner pubblica nel 1848 il *Manuel général de musique militaire à l'usage des armées françaises*, che testimonia la riorganizzazione delle fanfare reggimentali; l'iconografia e le fotografie della *Musique de la Garde de Paris* del 1859 mostrano imponenti sezioni di clarinetti;
 - **Gran Bretagna:** La fondazione della *Royal Military School of Music* a Kneller Hall (1857) istituisce uno standard professionale per i musicisti militari britannici;
 - **Prudenza metodologica:** Una fotografia o un dipinto d'epoca mostrano la postura e l'orientamento dello strumento, ma non possono rivelare con assoluta certezza cosa accade dentro la cavità orale (se il labbro superiore sia ripiegato o se i denti tocchino il becco). Non bisogna confondere la prescrizione dei trattati con l'eterogeneità della prassi viva.
 
@@ -255,11 +255,11 @@ Nel corso del XX secolo, la **single-lip** (denti superiori sul bocchino, labbro
 - Potenza, penetrazione armonica e brillantezza nei registri estremi.
 
 ### Il Doppio Labbro Moderno come scelta d'élite
-Il doppio labbro non è affatto morto con l'Ottocento: è sopravvissuto nel Novecento e nel panorama contemporaneo come scelta raffinatissima ad **ancia sotto**.
+Il doppio labbro non è affatto morto con l'Ottocento: è sopravvissuto nel Novecento e nel panorama contemporaneo come scelta consapevole ad **ancia sotto**.
 
 L'analisi organologica su strumenti storici appartenuti a virtuosi come il celebre clarinettista britannico **Reginald Kell** (noto per l'uso del vibrato e del doppio labbro) ha dimostrato che i suoi bocchini non recano alcuna traccia di usura o scalfitura provocata dai denti superiori, confermando una prassi a doppio labbro costante e rigorosa.
 
-Negli Stati Uniti, leggende del clarinetto come **Ralph McLane** (Philadelphia Orchestra), **Harold Wright** (Boston Symphony Orchestra) e oggi **Ricardo Morales** hanno scelto il doppio labbro moderno ad ancia sotto per le sue ineguagliabili qualità fisiologico-acustiche:
+Negli Stati Uniti, leggende del clarinetto come **Ralph McLane** (Philadelphia Orchestra), **Harold Wright** (Boston Symphony Orchestra) e oggi **Ricardo Morales** hanno scelto il doppio labbro moderno ad ancia sotto per quelle che i suoi interpreti considerano qualità fisiologico-acustiche superiori:
 - **Meccanismo naturale anti-morso (*anti-biting*):** impossibilità fisica di stringere eccessivamente l'ancia senza avvertire dolore al labbro superiore, garantendo la massima vibrazione libera della canna;
 - **Apertura totale della cavità faringea e laringea;**
 - **Omogeneità assoluta di timbro e controllo dinamico dal *pianissimo* impercettibile al *fortissimo*.
@@ -283,21 +283,21 @@ Staccato di punta ([tavola v5](tavole/v5.html)) e staccato ancorato, con la punt
 
 ## Capitolo 10 – Quadro Critico Epistemologico: Certezze Documentali vs Ipotesi
 
-Per un lavoro scientificamente ineccepibile, è fondamentale separare i fatti provati dalle ipotesi plausibili:
+Per un lavoro verificabile, è fondamentale separare i fatti provati dalle ipotesi plausibili:
 
-### ✅ Fatti storici documentati con certezza:
-1. Il predominio assoluto dell'impostazione con ancia sopra (*Obersichblasen*) e doppio labbro nel Settecento;
-2. La coesistenza pacifica delle due impostazioni all'inizio dell'Ottocento (Backofen 1803, Fröhlich 1810);
-3. La correlazione diretta stabilita da Iwan Müller (1812/1826) tra le nuove chiavi per il pollice destro, l'ancia sotto e l'appoggio dei denti superiori per il sostegno ergonomico;
-4. La bocciatura istituzionale del clarinetto Müller al Conservatorio di Parigi nel 1812 da parte della commissione Lefèvre;
-5. La fase di transizione documentata da Carnaud (1829);
-6. La codificazione di Frédéric Berr (1836): adozione dell'ancia sotto e categorica condanna del contatto dentale ("morso");
-7. La codificazione della scuola tedesca di Carl Baermann (1861) con ancia sotto e denti superiori prescritti sul becco con placca d'argento;
-8. La persistenza del doppio labbro ad ancia sotto nella scuola italiana fino agli anni '20 del Novecento (Sebastiani, Labanchi, Cioffi);
-9. La continuità della didattica francese a doppio labbro fino a Prosper Mimart (1911) e l'apertura all'appoggio dentale con Eugène Gay (1932);
-10. La sopravvivenza documentata del doppio labbro ad ancia sotto nel XX e XXI secolo (Reginald Kell, Ralph McLane, Harold Wright, Ricardo Morales).
+### Fatti storici documentati (con tipo di lettura):
+1. Il predominio dell'impostazione con ancia sopra (*Obersichblasen*) nel Settecento, con doppio labbro o con appoggio sui denti inferiori (Vanderhagen) — *indiretta*;
+2. La coesistenza pacifica delle due impostazioni all'inizio dell'Ottocento (Backofen 1803, Fröhlich 1810) — *indiretta / non verificata*;
+3. La correlazione diretta stabilita da Iwan Müller (1812/1826) tra le nuove chiavi per il pollice destro, l'ancia sotto e l'appoggio dei denti superiori per il sostegno ergonomico — *diretta, vedi riquadro al cap. 2*;
+4. La bocciatura istituzionale del clarinetto Müller al Conservatorio di Parigi nel 1812 da parte della commissione Lefèvre — *non verificata*;
+5. La fase di transizione documentata da Carnaud (1829) — *non verificata*;
+6. La codificazione di Frédéric Berr (1836): adozione dell'ancia sotto e categorica condanna del contatto dentale ("morso") — *indiretta*;
+7. La codificazione della scuola tedesca di Carl Baermann (1861) con ancia sotto e denti superiori prescritti sul becco con placca d'argento — *indiretta, data da verificare*;
+8. La persistenza del doppio labbro ad ancia sotto nella scuola italiana fino agli anni '20 del Novecento (Sebastiani, Labanchi, Cioffi) — *in dubbio, vedi riquadri al cap. 7*;
+9. La continuità della didattica francese a doppio labbro fino a Prosper Mimart (1911) e l'apertura all'appoggio dentale con Eugène Gay (1932) — *non verificata*;
+10. La sopravvivenza documentata del doppio labbro ad ancia sotto nel XX e XXI secolo (Reginald Kell, Ralph McLane, Harold Wright, Ricardo Morales) — *non verificata*.
 
-### 🔍 Ipotesi plausibili ma subordinate a ulteriori scavi d'archivio:
+### Ipotesi plausibili ma subordinate a ulteriori scavi d'archivio:
 1. L'influenza causale diretta e quantificabile delle bande militari sull'abbandono del doppio labbro in specifiche aree geografiche;
 2. L'esatta percentuale di musicisti d'orchestra che, pur leggendo metodi prescrittivi a labbro singolo, continuavano a suonare a doppio labbro nella prassi reale.
 
@@ -310,7 +310,7 @@ Per un lavoro scientificamente ineccepibile, è fondamentale separare i fatti pr
 | **Prassi Settecentesca (Antica)** | **Ancia Sopra** (*Obersichblasen*) | Labbro sup. ripiegato sull'ancia (Doppio labbro storico) | Labbro inf. ripiegato sul corpo rigido del becco | Mano dx (pollice) + labbra morbide | Eredità diretta dello *chalumeau*, dolcezza cameristica | V. Roeser, J.-X. Lefèvre, A. van der Hagen, M. Blasius |
 | **Transizione Inizio '800** | Coesistenza Sopra / Sotto | Libera scelta dell'esecutore | Libera scelta dell'esecutore | Pollice dx + labbra | Transizione empirica senza dogmi scolastici | J. G. H. Backofen (1803), G. Fröhlich (1811) |
 | **Rivoluzione Müller (1812–1826)** | **Ancia Sotto** (*Untersichblasen*) | **Denti superiori sul becco** (Presa dentale) | Labbro inf. sull'ancia vibrante | **Bocca / Denti sup.** (libera il pollice dx per le chiavi) | Ergonomia della meccanica a 13 chiavi, cromatismo completo | Iwan Müller, J. G. H. Backofen (1824) |
-| **Scuola Francese (1836–1932)** | **Ancia Sotto** (*Untersichblasen*) | **Labbro sup. ripiegato** (No denti sul becco!) | Labbro inf. sull'ancia vibrante | Labbra + pollice dx (poi sistema Boehm) | Timbro puro, flessibilità, morbidezza vocale anti-morso | F. Berr, H. Klosé, C. Rose, P. Mimart, E. Gay (1932) |
+| **Scuola Francese (1836–1932)** | **Ancia Sotto** (*Untersichblasen*) | **Labbro sup. ripiegato** (nessun dente sul becco) | Labbro inf. sull'ancia vibrante | Labbra + pollice dx (poi sistema Boehm) | Timbro puro, flessibilità, morbidezza vocale anti-morso | F. Berr, H. Klosé, C. Rose, P. Mimart, E. Gay (1932) |
 | **Scuola Germanica (1861)** | **Ancia Sotto** (*Untersichblasen*) | **Denti superiori sul becco** (Placca d'argento) | Labbro inf. sull'ancia vibrante | Denti superiori + pollice destro | Stabilità assoluta, resistenza, potenza, uniformità | Carl Baermann |
 | **Scuola Italiana (XIX – XX sec.)** | **Ancia Sotto** (*Untersichblasen*) | **Labbro sup. ripiegato** (Doppio labbro italiano) | Labbro inf. sull'ancia vibrante | Labbra + pollice dx (passaggio al Boehm) | Cantabilità belcantistica lirica, attenuazione becchi duri | F. Sebastiani, E. Labanchi, G. Cioffi, A. Magnani |
 | **Prassi Moderna Standard** | **Ancia Sotto** (*Untersichblasen*) | **Denti superiori sul becco** (*Single-lip*) | Labbro inf. sull'ancia vibrante | Denti sup. + appoggio pollice dx (collare/cuscinetto) | Didattica universale, proiezione sinfonica, resistenza | Standard internazionale moderno |
@@ -346,7 +346,7 @@ timeline
 Il clarinetto non ha compiuto la sua metamorfosi per un decreto accademico o per una moda passeggera.
 
 Nasce per stratificazione:
-1. **Prima cambia l'ancia:** scende dal labbro superiore a quello inferiore per assecondare la straordinaria mobilità della mandibola umana;
+1. **Prima cambia l'ancia:** scende dal labbro superiore a quello inferiore per assecondare la maggiore mobilità della mandibola umana;
 2. **Poi cambia la meccanica:** il moltiplicarsi delle chiavi occupa il pollice destro, privando lo strumento del suo storico pilastro manuale di sostegno;
 3. **La bocca diventa il nuovo punto di ancoraggio:** Müller trasferisce la funzione di stabilità dall'arto al cranio tramite il contatto dei denti sul becco;
 4. **Le scuole nazionali forgiano la propria identità:** la Germania abbraccia la presa dentale come presidio di sicurezza e resistenza; la Francia e l'Italia difendono per oltre un secolo il doppio labbro ad ancia sotto per salvaguardare la nobiltà del canto e la flessibilità espressiva;
@@ -356,7 +356,7 @@ E così, lentamente, l'asse di sostegno del clarinetto si è spostato:
 
 $$\text{Dalla Mano} \longrightarrow \text{Alla Bocca} \longrightarrow \text{Ai Denti} \longrightarrow \text{Al Bocchino}$$
 
-Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di canna: ha ridefinito il rapporto fisico, biomeccanico ed estetico tra il corpo dell'esecutore e lo spazio sonoro, diventando il meraviglioso strumento moderno che conosciamo oggi.
+Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di canna: ha ridefinito il rapporto fisico, biomeccanico ed estetico tra il corpo dell'esecutore e lo spazio sonoro, diventando lo strumento moderno che conosciamo oggi.
 
 ---
 
