@@ -31,6 +31,7 @@ Sito: https://craiate.github.io/SOTTOSOPRA/
 | `CONFRONTO_punto_7.md` | Allineamento di tabella, cronologia, cap. 10 e slogan: prima/dopo |
 | `CONFRONTO_punti_8-9.md` | Fonti e piè di pagina: prima/dopo |
 | `CONFRONTO_Berr_Traite.md` | Lettura diretta del Traité di Berr (1836): prima/dopo |
+| `CONFRONTO_fonti_primarie.md` | Lettura diretta di Müller, Carnaud e Baermann: prima/dopo |
 
 ## Info
 Progetto didattico a cura di Pascal Coppola.
