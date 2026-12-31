@@ -436,9 +436,16 @@ Nasce per stratificazione:
 4. **Le scuole nazionali forgiano la propria identità:** la Germania abbraccia la presa dentale come presidio di sicurezza e resistenza; la Francia difende per oltre un secolo il doppio labbro ad ancia sotto, l'Italia l'ancia sopra con il doppio labbro, per salvaguardare la nobiltà del canto e la flessibilità espressiva;
 5. **Le bande militari fungono da banco di prova estremo:** marcia, volume e mobilità accelerano la selezione della soluzione più stabile.
 
-E così, lentamente, l'asse di sostegno del clarinetto si è spostato:
+E così, lentamente, il clarinetto ha compiuto due rivoluzioni distinte, la direzione dell'ancia e il contatto:
 
-$$\text{Dalla Mano} \longrightarrow \text{Alla Bocca} \longrightarrow \text{Ai Denti} \longrightarrow \text{Al Bocchino}$$
+**DALL'ALTO ➔ AL BASSO · DAL LABBRO ➔ AL DENTE**
+
+> #### Si racconta anche… dalla mano al bocchino
+> **Si racconta:** l'asse di sostegno del clarinetto si sarebbe spostato «dalla mano ➔ alla bocca ➔ ai denti ➔ al bocchino»: le chiavi di Müller avrebbero tolto il sostegno al pollice, e la bocca lo avrebbe preso su di sé.
+>
+> **Le nostre fonti dicono:** le rivoluzioni sono due e distinte: la direzione dell'ancia (dall'alto al basso) e il contatto (dal doppio labbro alla presa dentale). Con Müller il pollice diventa sostegno, non lo perde (vedi cap. 2).
+>
+> *Stato: smentita dalle fonti secondarie*
 
 Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di canna: ha ridefinito il rapporto fisico, biomeccanico ed estetico tra il corpo dell'esecutore e lo spazio sonoro, diventando lo strumento moderno che conosciamo oggi.
 
