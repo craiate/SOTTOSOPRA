@@ -41,3 +41,9 @@ Ramo: `capitolo1-michel`. Fonti: Hoeprich, *The Clarinet* (2008), pp. 91–92, l
 - Il riquadro «Si racconta anche… Vanderhagen e il doppio labbro», che era già corretto e conserva la versione vecchia della scheda.
 - Diderot e d'Alembert nella scheda «Ancia sotto»: da verificare in un passaggio successivo.
 - Tabella comparativa, cronologia, capitolo 10, epilogo: punto 7 della mappa.
+
+## Aggiunta successiva (punto 6, ramo capitolo2-pollice)
+
+| Prima | Dopo |
+|---|---|
+| (assente) | Dopo il paragrafo su Michel (nel .md, dopo l'elenco): I becchi anteriori al 1800 giunti fino a noi, osserva Hoeprich, portano di rado segni dei denti, il che fa pensare a un uso quasi universale del doppio labbro (p. 92). Vanderhagen e Michel, con il loro «bec sur les dents», sarebbero allora un'eccezione documentata dai testi. Oppure il labbro inferiore, steso sui denti, bastava a non lasciare traccia sul legno. |

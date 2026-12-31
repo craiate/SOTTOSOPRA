@@ -65,6 +65,8 @@ L'analisi comparata degli antichi metodi europei (come documentato dalle ricerch
 - **Iwan Müller** (1821–1826): teorizzazione sistematica dell'ancia inferiore legata alla nuova meccanica.
 
 
+I becchi anteriori al 1800 giunti fino a noi, osserva Hoeprich, portano di rado segni dei denti, il che fa pensare a un uso quasi universale del doppio labbro (p. 92). Vanderhagen e Michel, con il loro «bec sur les dents», sarebbero allora un'eccezione documentata dai testi. Oppure il labbro inferiore, steso sui denti, bastava a non lasciare traccia sul legno.
+
 > #### Si racconta anche… Vanderhagen e il doppio labbro
 > **Si racconta:** Vanderhagen (1785) avrebbe prescritto il doppio labbro storico.
 >
