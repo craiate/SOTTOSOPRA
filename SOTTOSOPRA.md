@@ -78,7 +78,7 @@ I becchi anteriori al 1800 giunti fino a noi, osserva Hoeprich, portano di rado 
 > #### Si racconta anche… Michel e l'ancia sotto
 > **Si racconta:** Michel (c. 1800) sarebbe un esempio di ancia sotto, forse sulla scia del suo maestro Joseph Beer, che probabilmente suonava così.
 >
-> **Le nostre fonti dicono:** tre testimonianze indipendenti lo collocano con l'ancia sopra: Hoeprich (p. 91, «le bec sur les dents»), Carnaud nel 1829 (riportato da Hoeprich, p. 92) e Romero intorno al 1853 (citato in [Paone 2022](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf), indiretta). Hoeprich ne ricava anzi l'ipotesi opposta: se l'allievo prescrive l'ancia sopra, forse la usava anche il maestro.
+> **Le nostre fonti dicono:** tre testimonianze indipendenti lo collocano con l'ancia sopra: Hoeprich (p. 91, «le bec sur les dents»), Carnaud nel 1829 (riportato da Hoeprich, p. 92) e Romero intorno al 1853 (non verificato sul testo di Romero; citato in [Paone 2022](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf), indiretta). Hoeprich ne ricava anzi l'ipotesi opposta: se l'allievo prescrive l'ancia sopra, forse la usava anche il maestro.
 >
 > *Stato: smentita da fonti secondarie concordi (il metodo di Michel non è ancora letto direttamente)*
 
@@ -111,7 +111,7 @@ Il legame tra pollice e ancia sotto compare più tardi e in forma più modesta. 
 > #### Da verificare · il primato di Müller
 > **Si racconta:** Müller sarebbe il primo a prescrivere i denti superiori sul becco.
 >
-> **Le nostre fonti dicono:** Müller ammette entrambe le direzioni dell'ancia, preferisce quella sotto e consiglia una carta sui denti inferiori (p. 24, diretta); la prima prescrizione esplicita dei denti superiori sul becco è di Baermann.
+> **Le nostre fonti dicono:** Müller ammette entrambe le direzioni dell'ancia, preferisce quella sotto e consiglia una carta sui denti inferiori (p. 24, diretta); la più antica descrizione dei denti superiori sul becco che abbiamo letto è di Carnaud (1829), che la chiama «tedesca» (Hoeprich, p. 132); la prima prescrizione esplicita sarebbe di Baermann (1864), ancora da verificare sul metodo.
 >
 > *Stato: in dubbio*
 
@@ -490,7 +490,7 @@ Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di
 - **Rendall, F. Geoffrey** (1954 / 1971). *The Clarinet: Some Notes upon Its History and Construction*. London: Ernest Benn.
 - **Rice, Albert R.** (2003 / 2012). "The Development of the Clarinet as depicted in Austro-German Instruction Sources, 1732-1892", in *The Clarinet in the Classical Period*, Oxford University Press.
 - **Rice, Albert R.** (2017). *Notes for Clarinetists: A Guide to the Repertoire*. Oxford University Press.
-- **Paone, Luigi** (2022). *Reed above*. [PDF](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf).
+- **Paone, Gregorio Maria** (2022). «The Reed-Above Embouchure, Then and Now». *The Clarinet* 49/2 (marzo 2022). [PDF](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf).
 - **Pearson, Ingrid E.** (2007). [JSTOR](https://www.jstor.org/stable/25163902), pp. 204–206.
 - **Hoeprich, T. Eric** (1984). [DOI](https://doi.org/10.1093/earlyj/12.1.49).
 - **Charlton, David** (1988). *Early Music* XVI/3. [DOI](https://doi.org/10.1093/earlyj/xvi.3.396).

@@ -23,6 +23,13 @@ Sito: https://craiate.github.io/SOTTOSOPRA/
 | `tavole/` | Tavole interattive (conf1–3, v5, v6) |
 | `storia_imboccatura_clarinetto_v1_archivio.md` | Versione precedente, conservata come archivio |
 | `Analisi_Critica_Embouchure.md` | Scheda originale |
+| `REVISIONE_STILE_confronto.md` | Revisione di stile: confronto prima/dopo |
+| `CONFRONTO_capitolo_1.md` | Capitolo 1 (Michel Yost, becchi pre-1800): prima/dopo |
+| `CONFRONTO_capitolo_2.md` | Capitolo 2 (tesi del pollice, nuovo titolo): prima/dopo |
+| `CONFRONTO_punti_3-5.md` | Müller, Berr, Baermann: prima/dopo |
+| `CONFRONTO_capitolo_7.md` | Capitolo 7 (scuola italiana): prima/dopo |
+| `CONFRONTO_punto_7.md` | Allineamento di tabella, cronologia, cap. 10 e slogan: prima/dopo |
+| `CONFRONTO_punti_8-9.md` | Fonti e piè di pagina: prima/dopo |
 
 ## Info
 Progetto didattico a cura di Pascal Coppola.
