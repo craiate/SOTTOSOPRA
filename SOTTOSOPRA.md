@@ -88,23 +88,23 @@ La scelta era ancora aperta: la vecchia tradizione non era scomparsa e la nuova 
 
 ---
 
-## Capitolo 2 – La svolta organologica: Iwan Müller e la liberazione del pollice destro (1812–1826)
+## Capitolo 2 – …e intanto con Müller arriva una svolta… (1812–1826)
 
 La figura centrale della rivoluzione è **Iwan Müller** (1786–1854), virtuoso cosmopolita, costruttore e teorico.
 
-Nel 1812 Müller brevetta a Parigi il suo [*clarinette omnitonique* a 13 chiavi](https://www.researchcatalogue.net/view/2890707/2890706) con cuscinetti ermetici in pelle e feltro all'interno di svasature coniche. La vera novità organologica non è solo il numero delle chiavi, ma la loro collocazione ergonomica: alcune leve fondamentali vengono posizionate per essere **azionate direttamente dal pollice della mano destra**.
+Nel 1812 Müller brevetta a Parigi il suo [*clarinette omnitonique* a 13 chiavi](https://www.researchcatalogue.net/view/2890707/2890706) con cuscinetti ermetici in pelle e feltro all'interno di svasature coniche.
 
-### Il dilemma del sostegno
-Nel clarinetto antico a 5 o 6 chiavi, il pollice destro fungeva da pilastro fisso e quasi esclusivo di sostegno dello strumento contro la spinta della mano sinistra. Con la nuova meccanica a 13 chiavi di Müller, il pollice destro non può più rimanere bloccato: deve essere agile, libero di muoversi e di premere i tasti.
+### Il pollice destro: da chiave a sostegno
+Nel clarinetto settecentesco il pollice destro non era soltanto un sostegno: azionava la chiave del mi/si e, nei corni di bassetto, le chiavi del registro grave. Con Müller e i suoi seguaci, osserva Brymer, il pollice «ridusse le proprie funzioni ad agente di sostegno», e il poggiadito divenne necessario (Brymer, pp. 150–151). Müller stesso, del resto, insiste che il suo strumento si può suonare come uno con meno chiavi (Hoeprich, p. 159): **la nuova meccanica non impone, da sola, una nuova imboccatura.**
 
-Come compensare la stabilità perduta della mano? Müller formula una soluzione organico-meccanica integrata:
-1. **Ancia rivolta verso il basso (*Untersichblasen*);**
-2. **Appoggio solido dei denti incisivi superiori direttamente sul dorso del bocchino.**
+Il legame tra pollice e ancia sotto compare più tardi e in forma più modesta. Nel **1839** Franz Thaddeus Blatt raccomanda l'ancia sotto per tre ragioni, che Hoeprich chiama «insolite»: il pollice destro resta libero per la chiave del do diesis, il labbro superiore non si ferisce, e si conserva un aspetto più composto, perché il labbro superiore è troppo piccolo per coprire i denti senza fatica (Hoeprich, p. 162).
 
-Nel suo trattato fondamentale (*Anweisung zu der neuen Clarinette und der Clarinette-Alto*, Op. 24, Hofmeister, Lipsia, ca. 1825–1826, pp. 23–24), Müller spiega con chiarezza geometrica le ragioni: posizionando l'ancia sotto e ancorando i denti superiori al becco, il pollice destro viene scaricato dal compito di reggere l'intero peso dello strumento, rendendo possibili legature agili, salti e combinazioni cromatiche prima impensabili.
-
-La conclusione organologica è fondamentale: **nella fonte primaria di Müller, la nuova embouchure non nasce come un capriccio timbrico astratto, ma come diretta conseguenza dell'ergonomia meccanica dello strumento.**
-
+> #### Si racconta anche… il pollice che libera la bocca
+> **Si racconta:** nel clarinetto antico il pollice destro era il pilastro fisso del sostegno; con la meccanica a 13 chiavi di Müller deve diventare agile, e Müller compenserebbe la stabilità perduta con l'ancia sotto e i denti incisivi superiori sul dorso del bocchino, spiegandolo nell'*Anweisung* (ca. 1825–1826, pp. 23–24). La nuova embouchure sarebbe quindi una diretta conseguenza dell'ergonomia meccanica; Backofen nel 1824 osserverebbe che le nuove chiavi per il pollice rendono insostenibile l'ancia sopra.
+>
+> **Le nostre fonti dicono:** per Brymer accade il contrario: con Müller il pollice diventa sostegno (pp. 150–151). Müller dichiara il suo strumento suonabile come quelli con meno chiavi (Hoeprich, p. 159) e consiglia la carta sui denti inferiori (p. 24, diretta). Backofen non fa questo collegamento. Il nesso pollice–ancia sotto è solo una delle tre ragioni di Blatt, nel 1839.
+>
+> *Stato: smentita dalle fonti secondarie*
 
 > #### Da verificare · il primato di Müller
 > **Si racconta:** Müller sarebbe il primo a prescrivere i denti superiori sul becco.
@@ -113,7 +113,7 @@ La conclusione organologica è fondamentale: **nella fonte primaria di Müller, 
 >
 > *Stato: in dubbio*
 
-Questa intuizione trova conferma vent'anni dopo: nel **1824**, nella seconda edizione del suo metodo dedicata alla più complessa *Inventions-Klarinette*, anche **Backofen** modifica la propria posizione neutrale del 1803, osservando che le nuove chiavi per il pollice rendono ormai insostenibile la vecchia tecnica con ancia sopra. La meccanica stava comandando la tecnica.
+Nel **1824** Backofen, nell'edizione riveduta della sua *Anweisung*, loda la *Inventions-Klarinette* di Müller e ripete il consiglio di appoggiare l'ancia al labbro inferiore. Ma illustra strumenti a cinque e dodici chiavi, e dall'incisione sembra che lui stesso continuasse a suonare con l'ancia sopra (Hoeprich, pp. 93, 159).
 
 ---
 
