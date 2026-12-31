@@ -56,9 +56,9 @@ L'analisi comparata degli antichi metodi europei (come documentato dalle ricerch
 - **Joseph Friedrich Bernhard Caspar Majer** (1732, *Museum Musicum*): impostazione tradizionale con ancia sopra;
 - **Valentin Roeser** (1764): ancia sopra;
 - **Denis Diderot e Jean d'Alembert** (1768, *Encyclopédie*): tavole che illustrano le varianti dell'ancia;
-- **Amand van der Hagen** (1785, 1796): ancia sopra;
+- **Amand van der Hagen** (1785, 1796): ancia sopra, con il becco «sur les dents», poggiato sui denti inferiori (p. 6, lettura diretta): configurazione 1;
 - **Matthieu-Frédéric Blasius** (1796): ancia sopra;
-- **Joseph Michel / Michel Yost** (c. 1800): prassi francese tradizionale ad ancia superiore;
+- **Michel Yost**, detto «Michel» (*Méthode de clarinette*, c. 1800): ancia sopra e, come Vanderhagen, «le bec sur les dents» (Hoeprich, p. 91): configurazione 1. Nel 1829 Carnaud lo ricorda ancora come modello: «così suonavano Michel, i Lefèvre…» (Hoeprich, p. 92). Datazione da chiarire: Yost muore nel 1786 (Meloni, p. 43);
 - **Jean-Xavier Lefèvre** (1802): ancia sopra come norma istituzionale francese;
 - **Johann Georg Heinrich Backofen** (1803): presenta entrambe le possibilità come scelte aperte;
 - **Franz Joseph Fröhlich** (1810–1811): descrive entrambe le posizioni (*«Above or below»*);
@@ -73,12 +73,12 @@ L'analisi comparata degli antichi metodi europei (come documentato dalle ricerch
 > *Stato: smentita dalla fonte primaria*
 
 
-> #### In dubbio · Michel e l'ancia sotto
-> **Si racconta:** Joseph Michel (c. 1800) rappresenterebbe l'ancia sotto.
+> #### Si racconta anche… Michel e l'ancia sotto
+> **Si racconta:** Michel (c. 1800) sarebbe un esempio di ancia sotto, forse sulla scia del suo maestro Joseph Beer, che probabilmente suonava così.
 >
-> **Le nostre fonti dicono:** Romero (c. 1853) attribuisce a Michel la scuola francese ad ancia sopra (citato in [Paone 2022](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf), indiretta).
+> **Le nostre fonti dicono:** tre testimonianze indipendenti lo collocano con l'ancia sopra: Hoeprich (p. 91, «le bec sur les dents»), Carnaud nel 1829 (riportato da Hoeprich, p. 92) e Romero intorno al 1853 (citato in [Paone 2022](https://www.scuoladiclarinetto.it/wp-content/uploads/2022/06/reedabove.pdf), indiretta). Hoeprich ne ricava anzi l'ipotesi opposta: se l'allievo prescrive l'ancia sopra, forse la usava anche il maestro.
 >
-> *Stato: fonti in contraddizione*
+> *Stato: smentita da fonti secondarie concordi (il metodo di Michel non è ancora letto direttamente)*
 
 Nel **1803**, Heinrich Backofen, nella prima edizione della sua *Anweisung zum Clarinettenspiel* (Lipsia, Breitkopf & Härtel), fotografa con lucidità questo momento di equilibrio:
 
