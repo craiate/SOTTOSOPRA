@@ -115,6 +115,8 @@ Il legame tra pollice e ancia sotto compare più tardi e in forma più modesta. 
 
 Nel **1824** Backofen, nell'edizione riveduta della sua *Anweisung*, loda la *Inventions-Klarinette* di Müller e ripete il consiglio di appoggiare l'ancia al labbro inferiore. Ma illustra strumenti a cinque e dodici chiavi, e dall'incisione sembra che lui stesso continuasse a suonare con l'ancia sopra (Hoeprich, pp. 93, 159).
 
+La presa dentale, intanto, esiste, e a Parigi ha già un nome: è **la maniera tedesca**. Nel **1829** Carnaud, nella sua *Nouvelle méthode de la clarinette moderne*, descrive «l'altro modo, che i tedeschi hanno introdotto di recente in Francia: l'ancia è girata verso il labbro inferiore, che la stringe, e i denti superiori poggiano sul legno del becco» (Hoeprich, p. 132). Sette anni dopo Berr accuserà proprio Müller e gli altri tedeschi di mordere il becco «in eccesso» (Hoeprich, p. 160). Eppure nemmeno in Germania era la regola: sui becchi tedeschi di quegli anni i segni dei denti sono rari, segno di un largo uso del doppio labbro (Hoeprich, p. 132).
+
 ---
 
 ## Capitolo 3 – Le cause multifattoriali della svolta: acustica, anatomia e il sistema Boehm
@@ -148,12 +150,22 @@ Nel **1829**, la *Méthode pour la clarinette à 6 et à 13 clefs* di **Jean Car
 
 Con **Frédéric Berr** (1794–1838), nominato professore al Conservatorio di Parigi nel 1831, la distinzione tra direzione dell'ancia e contatto dentale trova la sua formulazione canonica.
 
-Nel suo celebre *Traité complet de la clarinette* (Parigi, 1836; poi edito a Weimar nel 1841), Berr raccomanda l'adozione dell'**ancia rivolta verso il basso**, ma lancia un fermo monito contro una cattiva abitudine che attribuisce ai clarinettisti tedeschi:
+Nel suo celebre *Traité complet de la clarinette* (Parigi, 1836; poi edito a Weimar nel 1841), Berr dedica una sezione alla «necessità di suonare con l'ancia sotto»:
 
-> **«mordre sur le bec»** *(mordere il bocchino con i denti)*.
+> «Il labbro inferiore ha più forza e mobilità di quello superiore; può quindi tenere l'imboccatura più a lungo senza stancarsi, e la sua flessibilità permette di eseguire più facilmente le sfumature. […] Sostengo che, per mie convinzioni e nell'interesse dello strumento, i miei allievi del Conservatorio debbano suonare con l'ancia sotto, e dopo due settimane di studio preferiranno questo modo di suonare a quello antico.»
+> — Berr, *Traité* (1836), nella traduzione inglese di Hoeprich, p. 160
 
-Per Berr, appoggiare direttamente i denti duri sul bocchino irrigidisce la muscolatura periorale, strozza la libera risonanza dell'aria e distrugge la flessibilità e l'eleganza del suono. Berr prescrive quindi che **entrambe le labbra debbano ricoprire i denti**:
+Ma Berr difende il **doppio labbro**, anche per evitare di mordere il becco, come a suo dire facevano «in eccesso» Iwan Müller e gli altri clarinettisti tedeschi (Hoeprich, p. 160). Prescrive quindi che **entrambe le labbra debbano ricoprire i denti**:
 > **Ancia sotto sì; denti superiori sul dorso del bocchino no.**
+
+> #### Da verificare · «mordre sur le bec»
+> **Si racconta:** Berr scriverebbe testualmente «mordre sur le bec»: appoggiare i denti sul bocchino irrigidisce la muscolatura periorale, strozza la risonanza e distrugge la flessibilità del suono.
+>
+> **Le nostre fonti dicono:** Hoeprich riporta il senso (Berr accusa Müller e i tedeschi di mordere il becco in eccesso), ma non le parole francesi (p. 160, indiretta).
+>
+> *Stato: da verificare sul testo del Traité*
+
+E non tutta Parigi seguì Berr. Nello stesso **1836** Buteaux, rivedendo il metodo di Lefèvre «augmentée du mécanisme de l'instrument perfectionné par Iwan Müller», difende l'**ancia sopra sul clarinetto a 13 chiavi**: questo principio, scrive, dà mobilità e sensibilità all'esecuzione, più definizione e mordente alle note brevi (Hoeprich, p. 160). Le due pratiche convivevano, e sullo stesso strumento di Müller.
 
 Nasce così la grande scuola francese del **doppio labbro ad ancia sotto**, tramandata attraverso una successione ininterrotta di illustri maestri del Conservatoire de Paris:
 - **Hyacinthe Klosé** (autore del celebre metodo del 1843);
@@ -166,23 +178,29 @@ Solo nel **1932**, con il metodo di **Eugène Gay**, la possibilità di appoggia
 
 ---
 
-## Capitolo 6 – La scuola germanica: Carl Baermann e la codificazione della *Single-Lip* (1861)
+## Capitolo 6 – La scuola germanica: Carl Baermann e la codificazione della *Single-Lip* (1864)
 
 Mentre la Francia difende il doppio labbro come presidio di purezza timbrica vocale, la scuola germanica trasforma l'impostazione a presa dentale in un canone programmatico.
 
-Nel **1861**, **Carl Baermann** (1811–1885), figlio di Heinrich Baermann per cui Weber scrisse i suoi capolavori, pubblica la *Vollständige Clarinett-Schule*, Op. 63 (Johann André, Offenbach/Main). A pagina 5, Baermann stabilisce:
+Nel **1864**, **Carl Baermann** (1811–1885), figlio di Heinrich Baermann per cui Weber scrisse i suoi capolavori, pubblica la *Vollständige Clarinett-Schule*, Op. 63 (Johann André, Offenbach/Main; data secondo Hoeprich, p. 181). A pagina 5 (da verificare sul metodo), Baermann stabilisce:
 - L'ancia deve stare sotto;
 - **I denti incisivi superiori devono toccare e far presa direttamente sul becco.**
 
-Baermann spiega che questa presa garantisce una resistenza muscolare ineguagliabile e una sicurezza totale nei passaggi più impervi. A riprova della rigidità del contatto, Baermann documenta l'uso di una **placca d'argento** incastonata sul dorso dei bocchini in legno per proteggerli dall'erosione provocata dai denti superiori.
+Baermann spiega che questa presa garantisce una resistenza muscolare ineguagliabile e una sicurezza totale nei passaggi più impervi. Suonava un becco con il **piano d'argento** (*silver facing*), cioè con la superficie su cui poggia l'ancia rivestita di metallo, per evitare che il legno si deformasse; ne discute anche i difetti, come la maggiore condensa (Hoeprich, p. 180).
 
+> #### Si racconta anche… la placca d'argento contro i denti
+> **Si racconta:** a riprova della rigidità del contatto, Baermann documenterebbe una placca d'argento incastonata sul dorso dei bocchini in legno, per proteggerli dall'erosione provocata dai denti superiori.
+>
+> **Le nostre fonti dicono:** la lamina d'argento riveste il piano dell'ancia, non il dorso, e serve contro la deformazione del legno; l'illustrazione del metodo mostra un «mouthpiece (with metal lay)» (Hoeprich, pp. 180–181, indiretta).
+>
+> *Stato: smentita dalla fonte secondaria*
 
-> #### Da verificare · 1861 o 1864?
-> **Si racconta:** la prescrizione si trova nell'edizione 1861, p. 5.
+> #### Si racconta anche… 1861 o 1864?
+> **Si racconta:** la prescrizione si troverebbe nell'edizione 1861, p. 5.
 >
-> **Le nostre fonti dicono:** la nostra ricerca la colloca nell'edizione 1864, § VI *Der Ansatz* (indiretta).
+> **Le nostre fonti dicono:** Hoeprich data il metodo Offenbach 1864 (p. 181); la nostra ricerca precedente lo colloca nell'edizione 1864, § VI *Der Ansatz* (indiretta). La prescrizione dei denti a p. 5 resta da leggere sul metodo.
 >
-> *Stato: da confrontare le due edizioni*
+> *Stato: 1864 secondo la fonte secondaria; la p. 5 è da verificare*
 
 La contrapposizione tra le due scuole a metà Ottocento può essere riassunta così:
 
