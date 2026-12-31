@@ -99,14 +99,16 @@ Nel 1812 Müller brevetta a Parigi il suo [*clarinette omnitonique* a 13 chiavi]
 ### Il pollice destro: da chiave a sostegno
 Nel clarinetto settecentesco il pollice destro non era soltanto un sostegno: azionava la chiave del mi/si e, nei corni di bassetto, le chiavi del registro grave. Con Müller e i suoi seguaci, osserva Brymer, il pollice «ridusse le proprie funzioni ad agente di sostegno», e il poggiadito divenne necessario (Brymer, pp. 150–151). Müller stesso, del resto, insiste che il suo strumento si può suonare come uno con meno chiavi (Hoeprich, p. 159): **la nuova meccanica non impone, da sola, una nuova imboccatura.**
 
-Il legame tra pollice e ancia sotto compare più tardi e in forma più modesta. Nel **1839** Franz Thaddeus Blatt raccomanda l'ancia sotto per tre ragioni, che Hoeprich chiama «insolite»: il pollice destro resta libero per la chiave del do diesis, il labbro superiore non si ferisce, e si conserva un aspetto più composto, perché il labbro superiore è troppo piccolo per coprire i denti senza fatica (Hoeprich, p. 162).
+Ma la meccanica di Müller non era neutrale. Berr, che lo aveva ascoltato a Parigi, gli rimprovera nel 1836 un congegno per legare con il **pollice destro** il mi♭ sul do e il do♯ sul si: «questo procedimento presentava l'inconveniente di **mordere il becco**», e nemmeno così si potevano fare quelle legature «senza essere obbligati a sostenere il clarinetto sulle ginocchia per impedirgli di cadere» (Berr, *Traité*, 1836, p. 2, lettura diretta). Altrove precisa che Müller «aveva messo a profitto questo difetto», il morso, «facendo lavorare il pollice della mano destra», ma «a detrimento del suono» (p. 8). I costruttori francesi sostituirono presto quel congegno con chiavi poste alla giusta altezza (p. 2): il pollice tornò a essere sostegno, come osserva Brymer. **La meccanica, dunque, non impose la presa dentale; il primo Müller la favoriva.**
 
-> #### Si racconta anche… il pollice che libera la bocca
+Il legame tra pollice e ancia sotto ritorna, in forma più modesta, nel 1839. Nel **1839** Franz Thaddeus Blatt raccomanda l'ancia sotto per tre ragioni, che Hoeprich chiama «insolite»: il pollice destro resta libero per la chiave del do diesis, il labbro superiore non si ferisce, e si conserva un aspetto più composto, perché il labbro superiore è troppo piccolo per coprire i denti senza fatica (Hoeprich, p. 162).
+
+> #### In dubbio · il pollice che libera la bocca
 > **Si racconta:** nel clarinetto antico il pollice destro era il pilastro fisso del sostegno; con la meccanica a 13 chiavi di Müller deve diventare agile, e Müller compenserebbe la stabilità perduta con l'ancia sotto e i denti incisivi superiori sul dorso del bocchino, spiegandolo nell'*Anweisung* (ca. 1825–1826, pp. 23–24). La nuova embouchure sarebbe quindi una diretta conseguenza dell'ergonomia meccanica; Backofen nel 1824 osserverebbe che le nuove chiavi per il pollice rendono insostenibile l'ancia sopra.
 >
-> **Le nostre fonti dicono:** per Brymer accade il contrario: con Müller il pollice diventa sostegno (pp. 150–151). Müller dichiara il suo strumento suonabile come quelli con meno chiavi (Hoeprich, p. 159) e consiglia la carta sui denti inferiori (p. 24, diretta). Backofen non fa questo collegamento. Il nesso pollice–ancia sotto è solo una delle tre ragioni di Blatt, nel 1839.
+> **Le nostre fonti dicono:** per Brymer accade il contrario: con Müller il pollice diventa sostegno (pp. 150–151). Müller dichiara il suo strumento suonabile come quelli con meno chiavi (Hoeprich, p. 159) e consiglia la carta sui denti inferiori (p. 24, diretta). Backofen non fa questo collegamento. Ma Berr, nel 1836, lega esplicitamente il congegno di Müller per il pollice destro al «mordre sur le bec» (pp. 2 e 8, diretta).
 >
-> *Stato: smentita dalle fonti secondarie*
+> *Stato: in dubbio. La tesi forte (la nuova meccanica impone i denti sul becco) è esagerata; il nesso tra il primo meccanismo di Müller e il morso è attestato da Berr*
 
 > #### Da verificare · il primato di Müller
 > **Si racconta:** Müller sarebbe il primo a prescrivere i denti superiori sul becco.
@@ -117,7 +119,7 @@ Il legame tra pollice e ancia sotto compare più tardi e in forma più modesta. 
 
 Nel **1824** Backofen, nell'edizione riveduta della sua *Anweisung*, loda la *Inventions-Klarinette* di Müller e ripete il consiglio di appoggiare l'ancia al labbro inferiore. Ma illustra strumenti a cinque e dodici chiavi, e dall'incisione sembra che lui stesso continuasse a suonare con l'ancia sopra (Hoeprich, pp. 93, 159).
 
-La presa dentale, intanto, esiste, e a Parigi ha già un nome: è **la maniera tedesca**. Nel **1829** Carnaud, nella sua *Nouvelle méthode de la clarinette moderne*, descrive «l'altro modo, che i tedeschi hanno introdotto di recente in Francia: l'ancia è girata verso il labbro inferiore, che la stringe, e i denti superiori poggiano sul legno del becco» (Hoeprich, p. 132). Sette anni dopo Berr accuserà proprio Müller e gli altri tedeschi di mordere il becco «in eccesso» (Hoeprich, p. 160). Eppure nemmeno in Germania era la regola: sui becchi tedeschi di quegli anni i segni dei denti sono rari, segno di un largo uso del doppio labbro (Hoeprich, p. 132).
+La presa dentale, intanto, esiste, e a Parigi ha già un nome: è **la maniera tedesca**. Nel **1829** Carnaud, nella sua *Nouvelle méthode de la clarinette moderne*, descrive «l'altro modo, che i tedeschi hanno introdotto di recente in Francia: l'ancia è girata verso il labbro inferiore, che la stringe, e i denti superiori poggiano sul legno del becco» (Hoeprich, p. 132). Sette anni dopo Berr chiamerà il morso «una cattiva abitudine che esiste soprattutto in Germania» (p. 8, diretta). Eppure nemmeno in Germania era la regola: sui becchi tedeschi di quegli anni i segni dei denti sono rari, segno di un largo uso del doppio labbro (Hoeprich, p. 132).
 
 ---
 
@@ -152,20 +154,22 @@ Nel **1829**, la *Méthode pour la clarinette à 6 et à 13 clefs* di **Jean Car
 
 Con **Frédéric Berr** (1794–1838), nominato professore al Conservatorio di Parigi nel 1831, la distinzione tra direzione dell'ancia e contatto dentale trova la sua formulazione canonica.
 
-Nel suo celebre *Traité complet de la clarinette* (Parigi, 1836; poi edito a Weimar nel 1841), Berr dedica una sezione alla «necessità di suonare con l'ancia sotto»:
+Nel suo celebre *Traité complet de la clarinette* (Parigi, 1836; poi edito a Weimar nel 1841), Berr dedica una sezione alla «nécessité de jouer l'anche en-dessous» (p. 8):
 
-> «Il labbro inferiore ha più forza e mobilità di quello superiore; può quindi tenere l'imboccatura più a lungo senza stancarsi, e la sua flessibilità permette di eseguire più facilmente le sfumature. […] Sostengo che, per mie convinzioni e nell'interesse dello strumento, i miei allievi del Conservatorio debbano suonare con l'ancia sotto, e dopo due settimane di studio preferiranno questo modo di suonare a quello antico.»
-> — Berr, *Traité* (1836), nella traduzione inglese di Hoeprich, p. 160
+> «La lèvre inférieure a plus de force et de mobilité que la lèvre supérieure ; elle peut donc tenir l'embouchure plus long-temps sans se fatiguer, et sa flexibilité lui permet d'exécuter plus facilement les nuances. […] Cependant je conseillerai de se tenir en garde contre une mauvaise habitude qui existe surtout en Allemagne : c'est de mordre sur le bec. Ce défaut donne une mauvaise qualité de sons, et nuit à la flexibilité de l'expression.»
+>
+> (Il labbro inferiore ha più forza e mobilità del superiore; può quindi tenere l'imboccatura più a lungo senza stancarsi, e la sua flessibilità gli permette di eseguire più facilmente le sfumature. […] Consiglierò tuttavia di guardarsi da una cattiva abitudine che esiste soprattutto in Germania: mordere il becco. Questo difetto dà una cattiva qualità di suono e nuoce alla flessibilità dell'espressione.)
+> — Berr, *Traité* (1836), p. 8, lettura diretta; traduzione nostra
 
-Ma Berr difende il **doppio labbro**, anche per evitare di mordere il becco, come a suo dire facevano «in eccesso» Iwan Müller e gli altri clarinettisti tedeschi (Hoeprich, p. 160). Prescrive quindi che **entrambe le labbra debbano ricoprire i denti**:
+Ma Berr difende il **doppio labbro**: il labbro inferiore copre i denti, poi «il portera la lèvre supérieure sur le bec pour l'envelopper, mais sans le mordre» (p. 8). E chiude: dopo quindici giorni di esercizio i suoi allievi preferiranno l'ancia sotto «à l'ancienne». Prescrive quindi che **entrambe le labbra debbano ricoprire i denti**:
 > **Ancia sotto sì; denti superiori sul dorso del bocchino no.**
 
-> #### Da verificare · «mordre sur le bec»
+> #### Si racconta anche… «mordre sur le bec»
 > **Si racconta:** Berr scriverebbe testualmente «mordre sur le bec»: appoggiare i denti sul bocchino irrigidisce la muscolatura periorale, strozza la risonanza e distrugge la flessibilità del suono.
 >
-> **Le nostre fonti dicono:** Hoeprich riporta il senso (Berr accusa Müller e i tedeschi di mordere il becco in eccesso), ma non le parole francesi (p. 160, indiretta).
+> **Le nostre fonti dicono:** l'espressione è autentica (p. 8, diretta), ma Berr dice soltanto che il morso dà «une mauvaise qualité de sons» e nuoce alla «flexibilité de l'expression». Rigidità, risonanza strozzata ed eleganza sono glosse posteriori.
 >
-> *Stato: da verificare sul testo del Traité*
+> *Stato: citazione verificata; glossa ampliata*
 
 E non tutta Parigi seguì Berr. Nello stesso **1836** Buteaux, rivedendo il metodo di Lefèvre «augmentée du mécanisme de l'instrument perfectionné par Iwan Müller», difende l'**ancia sopra sul clarinetto a 13 chiavi**: questo principio, scrive, dà mobilità e sensibilità all'esecuzione, più definizione e mordente alle note brevi (Hoeprich, p. 160). Le due pratiche convivevano, e sullo stesso strumento di Müller.
 
@@ -372,10 +376,10 @@ Per un lavoro verificabile, è fondamentale separare i fatti provati dalle ipote
 ### Fatti storici documentati (con tipo di lettura):
 1. Il predominio dell'impostazione con ancia sopra (*Obersichblasen*) nel Settecento, con doppio labbro o con appoggio sui denti inferiori (Vanderhagen) — *indiretta*;
 2. La coesistenza pacifica delle due impostazioni all'inizio dell'Ottocento (Backofen 1803, Fröhlich 1810) — *indiretta / non verificata*;
-3. La correlazione stabilita da Iwan Müller (1812/1826) tra le nuove chiavi per il pollice destro, l'ancia sotto e l'appoggio dei denti superiori — *smentita, vedi riquadro al cap. 2: con Müller il pollice diventa sostegno (Brymer); il legame pollice–ancia sotto compare in Blatt, 1839*;
+3. La correlazione tra il meccanismo di Müller per il pollice destro e il morso del becco — *in parte confermata, diretta (Berr 1836, pp. 2 e 8)*; la tesi che la nuova meccanica imponga i denti sul becco resta *in dubbio* (vedi riquadro al cap. 2);
 4. La bocciatura istituzionale del clarinetto Müller al Conservatorio di Parigi nel 1812 da parte della commissione Lefèvre — *non verificata*;
 5. La fase di transizione documentata da Carnaud (1829), che chiama «tedesca» la presa con i denti superiori sul becco — *indiretta (Hoeprich, p. 132)*;
-6. La codificazione di Frédéric Berr (1836): ancia sotto e doppio labbro contro il morso «in eccesso» dei tedeschi; nello stesso anno Buteaux difende l'ancia sopra — *indiretta (Hoeprich, p. 160)*;
+6. La codificazione di Frédéric Berr (1836): ancia sotto e doppio labbro contro il «mordre sur le bec», «mauvaise habitude» soprattutto tedesca; nello stesso anno Buteaux difende l'ancia sopra — *diretta (Berr, p. 8); Buteaux indiretta (Hoeprich, p. 160)*;
 7. La codificazione della scuola tedesca di Carl Baermann (1864) con ancia sotto e denti superiori prescritti sul becco; Baermann suona un becco a piano d'argento — *indiretta; data secondo Hoeprich, la p. 5 è da verificare*;
 8. La persistenza del doppio labbro ad ancia sotto nella scuola italiana fino agli anni '20 del Novecento (Sebastiani, Labanchi, Cioffi) — *in dubbio, vedi riquadri al cap. 7*;
 9. La continuità della didattica francese a doppio labbro fino a Prosper Mimart (1911) e l'apertura all'appoggio dentale con Eugène Gay (1932) — *non verificata*;
@@ -393,7 +397,7 @@ Per un lavoro verificabile, è fondamentale separare i fatti provati dalle ipote
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Prassi Settecentesca (Antica)** | **Ancia Sopra** (*Obersichblasen*) | Labbro sup. ripiegato sull'ancia (Doppio labbro storico) | Labbro inf. ripiegato sul corpo rigido del becco | Mano dx (pollice) + labbra morbide | Eredità diretta dello *chalumeau*, dolcezza cameristica | V. Roeser, J.-X. Lefèvre, A. van der Hagen, M. Blasius |
 | **Transizione Inizio '800** | Coesistenza Sopra / Sotto | Libera scelta dell'esecutore | Libera scelta dell'esecutore | Pollice dx + labbra | Transizione empirica senza dogmi scolastici | J. G. H. Backofen (1803), G. Fröhlich (1811) |
-| **Rivoluzione Müller (1812–1826)** | **Ancia Sotto** (*Untersichblasen*) | Ancia sotto preferita, carta sui **denti inferiori** (p. 24); presa dentale detta «tedesca» (Carnaud 1829) | Labbro inf. sull'ancia vibrante | **Pollice destro** ridotto a sostegno (Brymer) | Ergonomia della meccanica a 13 chiavi, cromatismo completo | Iwan Müller, J. G. H. Backofen (1824) |
+| **Rivoluzione Müller (1812–1826)** | **Ancia Sotto** (*Untersichblasen*) | Ancia sotto preferita, carta sui **denti inferiori** (p. 24); presa dentale detta «tedesca» (Carnaud 1829) | Labbro inf. sull'ancia vibrante | **Pollice destro**: congegno per le legature che favoriva il morso (Berr), poi ridotto a sostegno (Brymer) | Ergonomia della meccanica a 13 chiavi, cromatismo completo | Iwan Müller, J. G. H. Backofen (1824) |
 | **Scuola Francese (1836–1932)** | **Ancia Sotto** (*Untersichblasen*) | **Labbro sup. ripiegato** (nessun dente sul becco) | Labbro inf. sull'ancia vibrante | Labbra + pollice dx (poi sistema Boehm) | Timbro puro, flessibilità, morbidezza vocale anti-morso | F. Berr, H. Klosé, C. Rose, P. Mimart, E. Gay (1932); con Buteaux (1836) ancora ad ancia sopra |
 | **Scuola Germanica (1864)** | **Ancia Sotto** (*Untersichblasen*) | **Denti superiori sul becco** (becco a piano d'argento) | Labbro inf. sull'ancia vibrante | Denti superiori + pollice destro di sostegno | Stabilità assoluta, resistenza, potenza, uniformità | Carl Baermann |
 | **Scuola Italiana (XIX – XX sec.)** | **Ancia Sopra** (poi sotto, da Micozzi 1933) | **Labbro ripiegato** (Doppio labbro italiano) | Labbro sup. sull'ancia vibrante | Labbra + pollice dx (passaggio al Boehm) | Cantabilità belcantistica lirica, attenuazione becchi duri | F. Sebastiani, G. Labanchi, C. Della Giacoma, G. Cioffi, A. Magnani |
@@ -431,7 +435,7 @@ Il clarinetto non ha compiuto la sua metamorfosi per un decreto accademico o per
 
 Nasce per stratificazione:
 1. **Prima cambia l'ancia:** scende dal labbro superiore a quello inferiore per assecondare la maggiore mobilità della mandibola umana;
-2. **Intanto cambia la meccanica:** con Müller il pollice destro si riduce a sostegno; la nuova imboccatura non nasce dalle chiavi, ma convive con esse;
+2. **Intanto cambia la meccanica:** il primo congegno di Müller per il pollice destro favoriva il morso (Berr 1836); sostituito dai costruttori, il pollice torna sostegno. La meccanica non impone la presa dentale, ma la incoraggia;
 3. **Poi cambia il contatto:** dal doppio labbro alla presa dentale, che Parigi chiama «tedesca» già nel 1829;
 4. **Le scuole nazionali forgiano la propria identità:** la Germania abbraccia la presa dentale come presidio di sicurezza e resistenza; la Francia difende per oltre un secolo il doppio labbro ad ancia sotto, l'Italia l'ancia sopra con il doppio labbro, per salvaguardare la nobiltà del canto e la flessibilità espressiva;
 5. **Le bande militari fungono da banco di prova estremo:** marcia, volume e mobilità accelerano la selezione della soluzione più stabile.
@@ -443,9 +447,9 @@ E così, lentamente, il clarinetto ha compiuto due rivoluzioni distinte, la dire
 > #### Si racconta anche… dalla mano al bocchino
 > **Si racconta:** l'asse di sostegno del clarinetto si sarebbe spostato «dalla mano ➔ alla bocca ➔ ai denti ➔ al bocchino»: le chiavi di Müller avrebbero tolto il sostegno al pollice, e la bocca lo avrebbe preso su di sé.
 >
-> **Le nostre fonti dicono:** le rivoluzioni sono due e distinte: la direzione dell'ancia (dall'alto al basso) e il contatto (dal doppio labbro alla presa dentale). Con Müller il pollice diventa sostegno, non lo perde (vedi cap. 2).
+> **Le nostre fonti dicono:** le rivoluzioni sono due e distinte: la direzione dell'ancia (dall'alto al basso) e il contatto (dal doppio labbro alla presa dentale). Il primo Müller legava davvero il pollice al morso (Berr 1836), ma il congegno fu presto sostituito e il pollice tornò sostegno (vedi cap. 2).
 >
-> *Stato: smentita dalle fonti secondarie*
+> *Stato: semplificazione; il nesso esiste, ma non come legge*
 
 Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di canna: ha ridefinito il rapporto fisico, biomeccanico ed estetico tra il corpo dell'esecutore e lo spazio sonoro, diventando lo strumento moderno che conosciamo oggi.
 
@@ -458,7 +462,7 @@ Girandosi *sottosopra*, il clarinetto non ha semplicemente capovolto un pezzo di
 - **Backofen, Johann Georg Heinrich** (1824). *Anweisung zur Inventions-Klarinette*. 2ª edizione, Leipzig.
 - **Baermann, Carl** (1864). *Vollständige Clarinett-Schule*, Op. 63. Offenbach am Main: Johann André. (pp. 5 e segg.).
 - **Berr, Frédéric** (1835). *Nouvelle méthode de clarinette*. Paris.
-- **Berr, Frédéric** (1836). *Traité complet de la clarinette à quatorze et à six clés*. Paris: Meissonnier (ed. tedesca: Weimar, 1841).
+- **Berr, Frédéric** (1836). *Traité complet de la clarinette à 14 clefs*. Paris: E. Duverger (ed. tedesca: Weimar, 1841). Pp. 2, 8, lettura diretta. [IMSLP](https://imslp.org/wiki/Trait%C3%A9_complet_de_la_clarinette_(Berr,_Friedrich)).
 - **Blatt, Franz Thaddäus** (1843). *Méthode complète de clarinette*. 2ª edizione, Mainz: Schott.
 - **Blasius, Matthieu-Frédéric** (c. 1796). *Nouvelle méthode de clarinette*. Paris: Pleyel.
 - **Carnaud, Jean** (1829). *Méthode pour la clarinette à 6 et à 13 clefs*. Paris.

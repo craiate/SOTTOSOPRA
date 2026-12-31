@@ -30,6 +30,7 @@ Sito: https://craiate.github.io/SOTTOSOPRA/
 | `CONFRONTO_capitolo_7.md` | Capitolo 7 (scuola italiana): prima/dopo |
 | `CONFRONTO_punto_7.md` | Allineamento di tabella, cronologia, cap. 10 e slogan: prima/dopo |
 | `CONFRONTO_punti_8-9.md` | Fonti e piè di pagina: prima/dopo |
+| `CONFRONTO_Berr_Traite.md` | Lettura diretta del Traité di Berr (1836): prima/dopo |
 
 ## Info
 Progetto didattico a cura di Pascal Coppola.
